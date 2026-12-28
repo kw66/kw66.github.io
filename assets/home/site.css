@@ -1023,7 +1023,7 @@ body[data-home-view] .home-dialog:has(.figure-viewer) {
   [data-theme='dark'] .ink-view:before {
     --gild: #b9bdfd;
   }
-  .author__avatar-turntable.is-playing:after {
+  .author__avatar-turntable.is-playing .author__avatar-slot:after {
     color: transparent;
     background:
       linear-gradient(var(--base), var(--base)) 28% center/2px 6px no-repeat,

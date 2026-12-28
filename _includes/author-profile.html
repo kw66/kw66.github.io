@@ -38,7 +38,7 @@
   <div class="author__content">
     <h3 class="author__name">{{ display_name }}</h3>
     {% if page.permalink == "/" or page.url == "/" %}
-      {% if author.bio %}<p class="author__bio author__bio--homepage">Ph.D. · USTC<br><span>Computer Vision · Re-ID</span></p>{% endif %}
+      {% if author.bio %}<p class="author__bio author__bio--homepage">USTC → XMUT</p>{% endif %}
     {% else %}
       {% if author.bio %}<p class="author__bio">{{ author.bio | replace_first: ', ', '<br>' }}</p>{% endif %}
     {% endif %}

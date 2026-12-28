@@ -206,7 +206,7 @@ const homeUI = (() => {
 })();
 
 (() => {
-  const { $, motion, get, put, button, toast, watch } = homeUI;
+  const { $, motion, get, put, button, toast } = homeUI;
   const root = document.documentElement;
   const body = document.body;
   const mast = $('.masthead');
@@ -360,7 +360,6 @@ const homeUI = (() => {
   });
   if (!body.classList.contains('is-fixed-scale-home')) return;
   const player = $('#author-avatar-turntable');
-  const disc = $('.author__avatar-disc');
   const toggle = $('#author-avatar-slot');
   const audio = $('#author-avatar-audio');
   const volume = document.createElement('input');
@@ -372,52 +371,35 @@ const homeUI = (() => {
   const volumeBox = document.createElement('label');
   volumeBox.className = 'volume';
   volumeBox.append('♪', volume);
-  player.append(volumeBox);
+  player.after(volumeBox);
   volume.oninput = () => {
     audio.volume = Number(volume.value) / 100;
     put('kw.volume', volume.value);
   };
   audio.volume = Number(volume.value) / 100;
-  let angle = 0,
-    speed = 0,
-    previous = 0,
-    anim = 0;
-  function spin(now) {
-    const dt = Math.min(now - previous, 60);
-    previous = now;
-    speed += ((audio.paused ? 0 : 1) - speed) * (1 - Math.exp(-dt / 320));
-    angle = (angle + dt * 0.048 * speed) % 360;
-    disc.style.transform = 'rotate(' + angle + 'deg)';
-    anim = !motion.matches && (speed > 0.005 || !audio.paused) ? requestAnimationFrame(spin) : 0;
-  }
-  function state() {
-    const playing = !audio.paused;
+  function syncPlayback() {
+    const playing = !audio.paused && !audio.ended && !audio.error && audio.readyState >= audio.HAVE_CURRENT_DATA;
     player.classList.toggle('is-playing', playing);
+    volumeBox.hidden = !playing;
+    volume.disabled = !playing;
     toggle.setAttribute('aria-pressed', String(playing));
     toggle.title = playing ? '暂停头像唱片' : '播放头像唱片';
     toggle.setAttribute('aria-label', toggle.title);
-    if (!motion.matches && !anim && playing) anim = requestAnimationFrame(spin);
   }
-  audio.addEventListener('play', state);
-  audio.addEventListener('pause', state);
-  motion.addEventListener('change', state);
+  for (const event of ['playing', 'pause', 'ended', 'error', 'emptied']) {
+    audio.addEventListener(event, syncPlayback);
+  }
+  window.addEventListener('pageshow', syncPlayback);
   toggle.onclick = async () => {
     if (!audio.paused) return audio.pause();
     try {
       await audio.play();
-    } catch {
-      state();
-      toast('暂时无法播放，请稍后再试');
+    } catch (error) {
+      syncPlayback();
+      if (error.name !== 'AbortError') toast('暂时无法播放，请稍后再试');
     }
   };
-  watch(player, (on) => {
-    if (!on && anim) {
-      cancelAnimationFrame(anim);
-      anim = 0;
-    }
-    if (on) state();
-  });
-  state();
+  syncPlayback();
   const name = $('.author__name');
   if (name.textContent.trim() === 'Xulin Li') {
     name.classList.add('author-name');

@@ -1573,11 +1573,18 @@ body {
     display: block;
     overflow: hidden;
     border-radius: inherit;
-    will-change: transform;
 }
 
-.author__avatar-turntable.is-playing .author__avatar-disc {
-    animation: author-avatar-record-spin 6.4s linear infinite;
+/* Only the record's rim spins. The photo reel stays upright. */
+.author__avatar-turntable.is-playing .author__avatar-disc::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: conic-gradient(transparent, #e5bb68 12%, transparent 24% 50%, #fff5cb 62%, transparent 74%);
+    -webkit-mask-image: radial-gradient(closest-side, transparent 92%, #000 94% 98%, transparent 100%);
+    mask-image: radial-gradient(closest-side, transparent 92%, #000 94% 98%, transparent 100%);
+    animation: author-avatar-record-spin 7.5s linear infinite;
 }
 
 .author__avatar-tonearm {
@@ -1634,7 +1641,7 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .author__avatar-turntable.is-playing .author__avatar-disc {
+    .author__avatar-turntable.is-playing .author__avatar-disc::after {
         animation: none;
     }
 

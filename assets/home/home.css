@@ -233,9 +233,6 @@ body.is-fixed-scale-home .sidebar .author__bio--homepage {
   color: var(--sub);
   margin: 0;
 }
-body.is-fixed-scale-home .sidebar .author__bio span {
-  font-size: 13px;
-}
 body.is-fixed-scale-home .sidebar .author__profile-link {
   color: var(--ink);
   font-size: 13px;
@@ -243,20 +240,22 @@ body.is-fixed-scale-home .sidebar .author__profile-link {
 body.is-fixed-scale-home .sidebar .author__profile-link:hover {
   color: var(--accent);
 }
-body.is-fixed-scale-home .sidebar .author__avatar-slot {
-  overflow: hidden;
+body.is-fixed-scale-home .sidebar .author__avatar {
+  flex-basis: auto;
 }
-body.is-fixed-scale-home .author__avatar-turntable.is-playing .author__avatar-disc {
-  animation: none;
+body.is-fixed-scale-home .sidebar .author__avatar-slot {
+  overflow: visible;
 }
 .author__avatar-turntable:not(.is-playing):hover .author__avatar-tonearm {
   transform: rotate(1deg);
 }
-.author__avatar-turntable:after {
+.author__avatar-slot:after {
   content: '▶';
   position: absolute;
-  bottom: 6px;
-  right: 19px;
+  /* Put the badge just beyond the circle at 45 degrees. */
+  bottom: 14.645%;
+  right: 14.645%;
+  transform: translate(100%, 100%);
   display: grid;
   place-items: center;
   background: var(--ink);
@@ -266,10 +265,10 @@ body.is-fixed-scale-home .author__avatar-turntable.is-playing .author__avatar-di
   width: 27px;
   height: 27px;
   font: 11px sans-serif;
-  pointer-events: none;
+  pointer-events: auto;
   z-index: 7;
 }
-.author__avatar-turntable.is-playing:after {
+.author__avatar-turntable.is-playing .author__avatar-slot:after {
   content: 'Ⅱ';
   animation: pulse 1.6s infinite ease-out;
 }
@@ -281,32 +280,26 @@ body.is-fixed-scale-home .author__avatar-turntable.is-playing .author__avatar-di
     box-shadow: 0 0 0 12px transparent;
   }
 }
-.volume {
-  opacity: 0;
-  visibility: hidden;
+.author__avatar .volume:not([hidden]) {
   display: flex;
-  position: absolute;
-  left: 50%;
-  bottom: -3px;
   align-items: center;
+  justify-content: center;
   gap: 6px;
-  transform: translateX(-50%);
-  padding: 5px 9px;
-  border-radius: 16px;
-  background: var(--surface);
-  box-shadow: var(--shadow);
-  transition: opacity 0.2s;
+  max-width: 120px;
+  margin: 7px auto 0;
   color: var(--accent);
-  z-index: 8;
 }
 .volume input {
+  min-width: 0;
+  width: 100%;
+  height: 24px;
   margin: 0;
-  width: 80px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  cursor: pointer;
   accent-color: var(--accent);
-}
-.author__avatar-turntable:is(:hover, :focus-within) .volume {
-  opacity: 1;
-  visibility: visible;
 }
 #sidebar-home-tools {
   position: relative;
@@ -927,7 +920,7 @@ body.is-fixed-scale-home .paper-filter-chip:is(.is-active, :hover) {
     align-items: center;
   }
   body.is-fixed-scale-home .sidebar .profile_box {
-    justify-content: center;
+    justify-content: flex-start;
     gap: 5px;
     margin: 0;
   }
@@ -939,9 +932,6 @@ body.is-fixed-scale-home .paper-filter-chip:is(.is-active, :hover) {
   body.is-fixed-scale-home .sidebar .author__profile-link {
     font-size: 12px;
   }
-  body.is-fixed-scale-home .sidebar .author__bio span {
-    font-size: 11px;
-  }
   body.is-fixed-scale-home .sidebar .author__avatar-slot {
     width: 94px;
     max-width: 100%;
@@ -949,9 +939,7 @@ body.is-fixed-scale-home .paper-filter-chip:is(.is-active, :hover) {
   body.is-fixed-scale-home .author__avatar-turntable {
     width: 97px;
   }
-  .author__avatar-turntable:after {
-    right: 3px;
-    bottom: 3px;
+  .author__avatar-slot:after {
     width: 22px;
     height: 22px;
     font-size: 10px;
