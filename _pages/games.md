@@ -1,8 +1,8 @@
 ---
 permalink: /games/
 title: "小游戏"
-excerpt: "李旭霖制作的网页小游戏，包括研究生模拟器、研究生塔防、学习成仙、图片勇者、校园回忆录和科王象棋。"
-og_image: "/images/works/phd-simulator-v2-cover-card.webp"
+excerpt: "李旭霖制作的网页小游戏，包括研究生模拟器、科王象棋、研究生塔防、学习成仙、图片勇者和校园回忆录。"
+og_image: "/images/works/phd-simulator-v2-cover-card.webp?v=af27b1fe"
 author_profile: false
 page_class: project-hub-page
 ---
@@ -28,7 +28,7 @@ page_class: project-hub-page
 
     <article class="project-card">
       <a class="project-card__media" href="https://kw66.github.io/PhD_Simulator_V2/" target="_blank" rel="noopener noreferrer" aria-label="打开研究生模拟器v2.0">
-        <img src="{{ '/images/works/phd-simulator-v2-cover-card.webp' | relative_url }}" alt="研究生模拟器v2.0角色封面" width="1100" height="614" loading="lazy" decoding="async">
+        <img src="{{ '/images/works/phd-simulator-v2-cover-card.webp?v=af27b1fe' | relative_url }}" alt="研究生模拟器v2.0首页，角色图鉴与「大多数」天赋树" width="1035" height="720" loading="lazy" decoding="async">
       </a>
       <div class="project-card__body">
         <div class="project-card__main">
@@ -39,6 +39,22 @@ page_class: project-hub-page
           </div>
         </div>
         <p>研究生日常模拟游戏正式版，18位角色、分支天赋与成就成长，加入毕业盲审、求职和存档回溯。</p>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <a class="project-card__media" href="https://kw66.github.io/kw-chess/" target="_blank" rel="noopener noreferrer" aria-label="打开科王象棋">
+        <img src="{{ '/images/works/kw-chess-cover-card.webp?v=e85d302f' | relative_url }}" alt="科王象棋首页，马魂与剧情、对弈和比赛入口" width="1440" height="900" loading="lazy" decoding="async">
+      </a>
+      <div class="project-card__body">
+        <div class="project-card__main">
+          <h2>科王象棋</h2>
+          <div class="project-card__actions">
+            <a href="https://kw66.github.io/kw-chess/" target="_blank" rel="noopener noreferrer">游玩</a>
+            <a href="https://github.com/kw66/kw-chess" target="_blank" rel="noopener noreferrer" aria-label="查看科王象棋项目">项目</a>
+          </div>
+        </div>
+        <p>象棋剧情游戏，要在人机大战中下棋、推进剧情，并见证棋魂觉醒。</p>
       </div>
     </article>
 
@@ -105,22 +121,6 @@ page_class: project-hub-page
           </div>
         </div>
         <p>校园拍照打卡与个人回忆录游戏，可以导入校区地图、点亮拍照点、整理建筑与人物记忆。</p>
-      </div>
-    </article>
-
-    <article class="project-card">
-      <a class="project-card__media" href="https://kw66.github.io/kw-chess/" target="_blank" rel="noopener noreferrer" aria-label="打开科王象棋">
-        <img src="{{ '/images/works/kw-chess-cover-card.webp' | relative_url }}" alt="科王象棋封面" width="900" height="506" loading="lazy" decoding="async">
-      </a>
-      <div class="project-card__body">
-        <div class="project-card__main">
-          <h2>科王象棋</h2>
-          <div class="project-card__actions">
-            <a href="https://kw66.github.io/kw-chess/" target="_blank" rel="noopener noreferrer">游玩</a>
-            <a href="https://github.com/kw66/kw-chess" target="_blank" rel="noopener noreferrer" aria-label="查看科王象棋项目">项目</a>
-          </div>
-        </div>
-        <p>象棋剧情游戏，要在人机大战中下棋、推进剧情，并见证棋魂觉醒。</p>
       </div>
     </article>
   </div>

@@ -47,13 +47,26 @@ redirect_from:
 
       <article class='featured-item' data-featured-item>
         <div class='featured-item-image'>
-          <img src='images/works/phd-simulator-v2-cover-card.webp' alt='研究生模拟器v2.0角色封面' width='1100' height='614' loading='lazy' decoding='async'>
+          <img src='images/works/phd-simulator-v2-cover-card.webp?v=af27b1fe' alt='研究生模拟器v2.0首页，角色图鉴与「大多数」天赋树' width='1035' height='720' loading='lazy' decoding='async'>
         </div>
         <div class='featured-item-body'>
           <h3 class='featured-item-title'>&#127918; &#30740;&#31350;&#29983;&#27169;&#25311;&#22120;v2.0</h3>
           <div class='featured-actions'>
             <a class='featured-button' href='https://kw66.github.io/PhD_Simulator_V2/' target='_blank' rel='noopener noreferrer'>游玩</a>
             <a class='featured-button' href='https://github.com/kw66/PhD_Simulator_V2' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a>
+          </div>
+        </div>
+      </article>
+
+      <article class='featured-item' data-featured-item>
+        <div class='featured-item-image'>
+          <img src='images/works/kw-chess-cover-card.webp?v=e85d302f' alt='科王象棋首页，马魂与剧情、对弈和比赛入口' width='1440' height='900' loading='lazy' decoding='async'>
+        </div>
+        <div class='featured-item-body'>
+          <h3 class='featured-item-title'>&#128081; &#31185;&#29579;&#35937;&#26827;</h3>
+          <div class='featured-actions'>
+            <a class='featured-button' href='https://kw66.github.io/kw-chess/' target='_blank' rel='noopener noreferrer'>游玩</a>
+            <a class='featured-button' href='https://github.com/kw66/kw-chess' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a>
           </div>
         </div>
       </article>
@@ -106,19 +119,6 @@ redirect_from:
           <div class='featured-actions'>
             <a class='featured-button' href='https://kw66.github.io/campus-memoir/' target='_blank' rel='noopener noreferrer'>游玩</a>
             <a class='featured-button' href='https://github.com/kw66/campus-memoir' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a>
-          </div>
-        </div>
-      </article>
-
-      <article class='featured-item' data-featured-item>
-        <div class='featured-item-image'>
-          <img src='images/works/kw-chess-cover-card.webp' alt='科王象棋封面' width='900' height='506' loading='lazy' decoding='async'>
-        </div>
-        <div class='featured-item-body'>
-          <h3 class='featured-item-title'>&#128081; &#31185;&#29579;&#35937;&#26827;</h3>
-          <div class='featured-actions'>
-            <a class='featured-button' href='https://kw66.github.io/kw-chess/' target='_blank' rel='noopener noreferrer'>游玩</a>
-            <a class='featured-button' href='https://github.com/kw66/kw-chess' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a>
           </div>
         </div>
       </article>
