@@ -190,8 +190,8 @@ body {
     cursor: grabbing;
 }
 
-.featured-viewport.is-dragging,
-.featured-viewport.is-dragging * {
+.featured-viewport,
+.featured-viewport * {
     user-select: none;
     -webkit-user-select: none;
 }

@@ -1095,30 +1095,13 @@ redirect_from:
       featuredState.autoScrollPauseUntil = (window.performance?.now?.() || 0) + duration;
     }
 
-    function getFeaturedMobileImageHeight() {
-      return clamp(getViewportWidth() * 0.28, 96, 126);
-    }
-
-    function getFeaturedMobileItemWidth(item) {
+    function getFeaturedAspectRatio(item) {
+      // Lazy images already declare their intrinsic size. Their rendered width
+      // before loading is the card width we are trying to calculate.
       const image = item.querySelector('.featured-item-image img');
-      const naturalWidth = image?.naturalWidth || image?.width || 160;
-      const naturalHeight = image?.naturalHeight || image?.height || 100;
-      const aspectRatio = naturalWidth / Math.max(naturalHeight, 1);
-      const targetWidth = getFeaturedMobileImageHeight() * aspectRatio;
-      return clamp(targetWidth, getViewportWidth() * 0.34, getViewportWidth() * 0.58);
-    }
-
-    function getFeaturedDesktopImageHeight() {
-      return clamp(getViewportWidth() * 0.15, 132, 174);
-    }
-
-    function getFeaturedDesktopItemWidth(item) {
-      const image = item.querySelector('.featured-item-image img');
-      const naturalWidth = image?.naturalWidth || image?.width || 160;
-      const naturalHeight = image?.naturalHeight || image?.height || 100;
-      const aspectRatio = naturalWidth / Math.max(naturalHeight, 1);
-      const targetWidth = getFeaturedDesktopImageHeight() * aspectRatio;
-      return clamp(targetWidth, 240, 352);
+      const width = Number(image?.getAttribute('width')) || image?.naturalWidth;
+      const height = Number(image?.getAttribute('height')) || image?.naturalHeight;
+      return width && height ? width / height : 1.6;
     }
 
     function ensureFeaturedLoopStructure(track) {
@@ -1148,12 +1131,16 @@ redirect_from:
         return;
       }
 
-      const widths = isMobileHomeLayout()
-        ? originals.map((item) => `${getFeaturedMobileItemWidth(item).toFixed(2)}px`)
-        : originals.map((item) => `${getFeaturedDesktopItemWidth(item).toFixed(2)}px`);
+      const mobile = isMobileHomeLayout();
+      const viewportWidth = getViewportWidth();
+      const imageHeight = mobile
+        ? clamp(viewportWidth * 0.28, 96, 126)
+        : clamp(window.innerWidth * 0.15, 132, 174);
 
-      originals.forEach((item, index) => {
-        item.style.setProperty('--featured-item-width', widths[index]);
+      originals.forEach((item) => {
+        const width = imageHeight * getFeaturedAspectRatio(item);
+        const itemWidth = mobile ? clamp(width, viewportWidth * 0.34, viewportWidth * 0.58) : width;
+        item.style.setProperty('--featured-item-width', `${itemWidth.toFixed(2)}px`);
       });
     }
 
@@ -1166,7 +1153,8 @@ redirect_from:
 
     function getFeaturedItemStep(item, track) {
       if (!item || !track) return 0;
-      return item.getBoundingClientRect().width + getFeaturedTrackGap(track);
+      // translate3d and the flex gap both use unscaled layout pixels.
+      return parseFloat(window.getComputedStyle(item).width) + getFeaturedTrackGap(track);
     }
 
     function applyFeaturedLoopOffset(track) {
@@ -1254,13 +1242,18 @@ redirect_from:
       normalizeFeaturedLoop(track);
     }
 
+    function moveFeaturedByClientPixels(delta) {
+      const scale = Number(document.getElementById(desktopScaleShellId)?.dataset.scale) || 1;
+      advanceFeaturedLoop(delta / scale);
+    }
+
     function startFeaturedAutoScroll() {
       const track = document.getElementById('featured-track');
       clearFeaturedAutoScroll();
       if (!track || !isFeaturedLoopLayout() || prefersReducedMotion) return;
 
       featuredState.autoScrollTimerId = window.setInterval(() => {
-        if (document.hidden) return;
+        if (document.hidden || featuredState.dragAxis === 'horizontal') return;
         if ((window.performance?.now?.() || 0) < featuredState.autoScrollPauseUntil) return;
         advanceFeaturedLoop(1);
       }, 48);
@@ -1347,7 +1340,7 @@ redirect_from:
         if (featuredState.dragDistance > 6) {
           featuredState.suppressClick = true;
         }
-        advanceFeaturedLoop(-deltaX);
+        moveFeaturedByClientPixels(-deltaX);
         event.preventDefault();
       });
 
@@ -1383,6 +1376,8 @@ redirect_from:
 
       ['pointerup', 'pointercancel', 'lostpointercapture'].forEach((eventName) => {
         viewport.addEventListener(eventName, (event) => {
+          // A touch transfers implicit capture from the image to the viewport.
+          if (eventName === 'lostpointercapture' && event.target !== viewport) return;
           finishFeaturedPointerDrag(typeof event.pointerId === 'number' ? event.pointerId : null);
         });
       });
@@ -1398,7 +1393,7 @@ redirect_from:
           : (event.shiftKey && Math.abs(event.deltaY) > 0.5 ? event.deltaY : 0);
         if (Math.abs(horizontalDelta) < 0.5) return;
         pauseFeaturedAutoScroll(3200);
-        advanceFeaturedLoop(horizontalDelta);
+        moveFeaturedByClientPixels(horizontalDelta);
         event.preventDefault();
       }, { passive: false });
 
