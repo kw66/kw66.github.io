@@ -36,9 +36,9 @@ redirect_from:
         <div class='featured-item-body'>
           <h3 class='featured-item-title'>&#128339; &#20840;&#26102;&#27573;&#34892;&#20154;&#37325;&#35782;&#21035;</h3>
           <div class='featured-actions'>
-            <a class='featured-button' href='https://arxiv.org/abs/2509.16635' target='_blank' rel='noopener noreferrer'><span class="action-icon" aria-hidden="true">&#128196;&nbsp;</span>论文</a>
-            <a class='featured-button' href='https://github.com/kw66/AT-ReID' target='_blank' rel='noopener noreferrer'><span class="action-icon" aria-hidden="true">&#128451;&#65039;&nbsp;</span>数据集</a>
-            <a class='featured-button' href='https://github.com/kw66/AT-ReID/tree/main/AT-ReID' target='_blank' rel='noopener noreferrer'><span class="action-icon" aria-hidden="true">&#128187;&nbsp;</span>代码</a>
+            <a class='featured-button' href='https://arxiv.org/abs/2509.16635' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg>论文</a>
+            <a class='featured-button' href='https://github.com/kw66/AT-ReID' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg>数据集</a>
+            <a class='featured-button' href='https://github.com/kw66/AT-ReID/tree/main/AT-ReID' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></svg>代码</a>
           </div>
         </div>
       </article>
@@ -51,7 +51,7 @@ redirect_from:
           <h3 class='featured-item-title'>&#127918; &#30740;&#31350;&#29983;&#27169;&#25311;&#22120;v1.0</h3>
           <div class='featured-actions'>
             <a class='featured-button' href='https://kw66.github.io/PhD_Simulator/' target='_blank' rel='noopener noreferrer'>游玩</a>
-            <a class='featured-button' href='https://github.com/kw66/PhD_Simulator' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a>
+            <a class='featured-button' href='https://github.com/kw66/PhD_Simulator' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></svg>项目</a>
           </div>
         </div>
       </article>
@@ -64,7 +64,7 @@ redirect_from:
           <h3 class='featured-item-title'>&#127918; &#30740;&#31350;&#29983;&#27169;&#25311;&#22120;v2.0</h3>
           <div class='featured-actions'>
             <a class='featured-button' href='https://kw66.github.io/PhD_Simulator_V2/' target='_blank' rel='noopener noreferrer'>游玩</a>
-            <a class='featured-button' href='https://github.com/kw66/PhD_Simulator_V2' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a>
+            <a class='featured-button' href='https://github.com/kw66/PhD_Simulator_V2' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></svg>项目</a>
           </div>
         </div>
       </article>
@@ -77,7 +77,7 @@ redirect_from:
           <h3 class='featured-item-title'>&#128081; &#31185;&#29579;&#35937;&#26827;</h3>
           <div class='featured-actions'>
             <a class='featured-button' href='https://kw66.github.io/kw-chess/' target='_blank' rel='noopener noreferrer'>游玩</a>
-            <a class='featured-button' href='https://github.com/kw66/kw-chess' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a>
+            <a class='featured-button' href='https://github.com/kw66/kw-chess' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></svg>项目</a>
           </div>
         </div>
       </article>
@@ -90,7 +90,7 @@ redirect_from:
           <h3 class='featured-item-title'>&#127918; 研究生塔防 <span class='featured-status'>开发中</span></h3>
           <div class='featured-actions'>
             <a class='featured-button' href='https://kw66.github.io/phd-td/' target='_blank' rel='noopener noreferrer'>游玩</a>
-            <a class='featured-button' href='https://github.com/kw66/phd-td' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a>
+            <a class='featured-button' href='https://github.com/kw66/phd-td' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></svg>项目</a>
           </div>
         </div>
       </article>
@@ -103,7 +103,7 @@ redirect_from:
           <h3 class='featured-item-title'>&#128218; 学习成仙 <span class='featured-status'>开发中</span></h3>
           <div class='featured-actions'>
             <a class='featured-button' href='https://kw66.github.io/study-ascension/' target='_blank' rel='noopener noreferrer'>游玩</a>
-            <a class='featured-button' href='https://github.com/kw66/study-ascension' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a>
+            <a class='featured-button' href='https://github.com/kw66/study-ascension' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></svg>项目</a>
           </div>
         </div>
       </article>
@@ -116,7 +116,7 @@ redirect_from:
           <h3 class='featured-item-title'>&#128247; &#22270;&#29255;&#21191;&#32773;</h3>
           <div class='featured-actions'>
             <a class='featured-button' href='https://kw66.github.io/photo-hero/' target='_blank' rel='noopener noreferrer'>游玩</a>
-            <a class='featured-button' href='https://github.com/kw66/photo-hero' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a>
+            <a class='featured-button' href='https://github.com/kw66/photo-hero' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></svg>项目</a>
           </div>
         </div>
       </article>
@@ -129,19 +129,19 @@ redirect_from:
           <h3 class='featured-item-title'>&#127979; 校园回忆录</h3>
           <div class='featured-actions'>
             <a class='featured-button' href='https://kw66.github.io/campus-memoir/' target='_blank' rel='noopener noreferrer'>游玩</a>
-            <a class='featured-button' href='https://github.com/kw66/campus-memoir' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a>
+            <a class='featured-button' href='https://github.com/kw66/campus-memoir' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></svg>项目</a>
           </div>
         </div>
       </article>
 
       <article class='featured-item' data-featured-item data-category='research'>
         <a class='featured-item-image' draggable='false' href='/research-figures/' target='_blank' rel='noopener noreferrer'>
-          <img src='data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=' data-srcset='images/thumbs/research-figures-cover-320.webp 320w, images/thumbs/research-figures-cover-640.webp 640w, images/works/research-figures-cover-card.webp 1100w' sizes='(max-width: 700px) 196px, 360px' alt='Research figures project cover' width='1100' height='534' decoding='async'>
+          <img src='/images/works/figure-studio.svg' alt='科研绘图，从草图到成品' width='1120' height='600' decoding='async'>
         </a>
         <div class='featured-item-body'>
           <h3 class='featured-item-title'>&#128396;&#65039; <span class="figure-prefix">从草图到成品之</span>科研绘图</h3>
           <div class='featured-actions'>
-            <a class='featured-button' href='https://github.com/kw66/research-figures' target='_blank' rel='noopener noreferrer'><span class="action-icon" aria-hidden="true">&#128736;&#65039;&nbsp;</span>项目</a>
+            <a class='featured-button' href='https://github.com/kw66/research-figures' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></svg>项目</a>
           </div>
         </div>
       </article>
@@ -175,7 +175,7 @@ redirect_from:
       <cite class='work-title' lang='en'>&ldquo;MFEN: Multi-Frequency Expert Network for Visible-Infrared Person Re-ID&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <span class='work-meta'>CVPR 2026 &#10024; Highlight</span>
       <span class='paper-tags'><span class='paper-tag'>MoE</span><span class='paper-tag'>Frequency</span></span>
-      <span class='paper-actions'><a class='paper-link-button' href='https://arxiv.org/abs/2606.12051' target='_blank' rel='noopener noreferrer'>&#128196; 论文</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/MFEN' target='_blank' rel='noopener noreferrer'>&#127912; 画图PPT</a></span>
+      <span class='paper-actions'><a class='paper-link-button' href='https://arxiv.org/abs/2606.12051' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg>论文</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/MFEN' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v13H4zM12 17v4M8 21h8M8 12l3-3 3 2 2-3"/></svg>画图PPT</a></span>
     </p>
   </article>
 
@@ -185,7 +185,7 @@ redirect_from:
       <cite class='work-title' lang='en'>&ldquo;Causal Clothes-Invariant Feature Learning for Cloth-Changing Person Re-ID&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <span class='work-meta'>IEEE TCSVT 2026</span>
       <span class='paper-tags'><span class='paper-tag'>Causal Inference</span></span>
-      <span class='paper-actions'><a class='paper-link-button' href='https://arxiv.org/abs/2305.06145' target='_blank' rel='noopener noreferrer'>&#128196; 论文</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/CCIL' target='_blank' rel='noopener noreferrer'>&#127912; 画图PPT</a></span>
+      <span class='paper-actions'><a class='paper-link-button' href='https://arxiv.org/abs/2305.06145' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg>论文</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/CCIL' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v13H4zM12 17v4M8 21h8M8 12l3-3 3 2 2-3"/></svg>画图PPT</a></span>
     </p>
   </article>
 
@@ -195,7 +195,7 @@ redirect_from:
       <cite class='work-title' lang='en'>&ldquo;ANFI: Rethinking Neighbor Feature Interaction in Person Re-ID&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <span class='work-meta'>ECCV 2026</span>
       <span class='paper-tags'><span class='paper-tag'>Graph</span></span>
-      <span class='paper-actions'><a class='paper-link-button' href='https://arxiv.org/abs/2607.25407' target='_blank' rel='noopener noreferrer'>&#128196; 论文</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/ANFI' target='_blank' rel='noopener noreferrer'>&#127912; 画图PPT</a></span>
+      <span class='paper-actions'><a class='paper-link-button' href='https://arxiv.org/abs/2607.25407' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg>论文</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/ANFI' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v13H4zM12 17v4M8 21h8M8 12l3-3 3 2 2-3"/></svg>画图PPT</a></span>
     </p>
   </article>
 
@@ -204,7 +204,7 @@ redirect_from:
       <span class='work-authors'>Wajahat Khalid, Bin Liu, <strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Yubo Wang, Muhammad Sher Afgan</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;MCVL: Multi-Space Cross-View Learning for Aerial-Ground Person Re-Identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <span class='work-meta'>ECCV 2026</span>
-      <span class='paper-actions'><a class='paper-link-button' href='https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7411.pdf' target='_blank' rel='noopener noreferrer'>&#128196; 论文</a></span>
+      <span class='paper-actions'><a class='paper-link-button' href='https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7411.pdf' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg>论文</a></span>
     </p>
   </article>
 
@@ -213,7 +213,7 @@ redirect_from:
       <span class='work-authors'>Yubo Wang, Yan Lu, Bin Liu, <strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Jixiang Niu</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;R<sup>2</sup>TUA: Reconstruction-residual Based Targeted and Untargeted Attack Against Text-Image Person Re-Identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <span class='work-meta'>CVPR 2026</span>
-      <span class='paper-actions'><a class='paper-link-button' href='https://openaccess.thecvf.com/content/CVPR2026/html/Wang_R2TUA_Reconstruction-residual_Based_Targeted_and_Untargeted_Attack_Against_Text-Image_Person_CVPR_2026_paper.html' target='_blank' rel='noopener noreferrer'>&#128196; 论文</a></span>
+      <span class='paper-actions'><a class='paper-link-button' href='https://openaccess.thecvf.com/content/CVPR2026/html/Wang_R2TUA_Reconstruction-residual_Based_Targeted_and_Untargeted_Attack_Against_Text-Image_Person_CVPR_2026_paper.html' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg>论文</a></span>
     </p>
   </article>
 
@@ -222,7 +222,7 @@ redirect_from:
       <span class='work-authors'>Qinhong Yang, Dongdong Chen, Qi Chu, Tao Gong, Qiankun Liu, Zhentao Tan, <strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Huamin Feng, Nenghai Yu</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;MagicPaint: Operate Anything for Image Inpainting with Diffusion Model&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <span class='work-meta'>AAAI 2026</span>
-      <span class='paper-actions'><a class='paper-link-button' href='https://doi.org/10.1609/aaai.v40i14.38151' target='_blank' rel='noopener noreferrer'>&#128196; 论文</a> <a class='paper-link-button' href='https://github.com/littleYaang/MagicPaint' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/MagicPaint' target='_blank' rel='noopener noreferrer'>&#127912; 画图PPT</a></span>
+      <span class='paper-actions'><a class='paper-link-button' href='https://doi.org/10.1609/aaai.v40i14.38151' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg>论文</a> <a class='paper-link-button' href='https://github.com/littleYaang/MagicPaint' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></svg>项目</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/MagicPaint' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v13H4zM12 17v4M8 21h8M8 12l3-3 3 2 2-3"/></svg>画图PPT</a></span>
     </p>
   </article>
 
@@ -231,7 +231,7 @@ redirect_from:
       <span class='work-authors'>Chenyang Wang, Bin Liu, <strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Nenghai Yu</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;PID-Level Dense Text and Attribute-Indexed Semantic Prototypes for Exemplar-Free Lifelong Person Re-Identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <span class='work-meta'>PRCV 2026</span>
-      <span class='paper-actions'><span class='paper-link-button paper-link-button--disabled' aria-disabled='true'>&#128196; 论文</span> <a class='paper-link-button' href='https://github.com/kw66/ReID-text-annotation' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a></span>
+      <span class='paper-actions'><span class='paper-link-button paper-link-button--disabled' aria-disabled='true'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg>论文</span> <a class='paper-link-button' href='https://github.com/kw66/ReID-text-annotation' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></svg>项目</a></span>
     </p>
   </article>
 
@@ -240,7 +240,7 @@ redirect_from:
       <span class='work-authors'>Wajahat Khalid, Bin Liu, <strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Muhammad Waqas, Muhammad Sher Afgan</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;Bridging the Sky and Ground: Towards View-Invariant Feature Learning for Aerial-Ground Person Re-Identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <span class='work-meta'>ICCV 2025</span>
-      <span class='paper-actions'><a class='paper-link-button' href='https://openaccess.thecvf.com/content/ICCV2025/html/Khalid_Bridging_the_Sky_and_Ground_Towards_View-Invariant_Feature_Learning_for_ICCV_2025_paper.html' target='_blank' rel='noopener noreferrer'>&#128196; 论文</a></span>
+      <span class='paper-actions'><a class='paper-link-button' href='https://openaccess.thecvf.com/content/ICCV2025/html/Khalid_Bridging_the_Sky_and_Ground_Towards_View-Invariant_Feature_Learning_for_ICCV_2025_paper.html' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg>论文</a></span>
     </p>
   </article>
 
@@ -250,7 +250,7 @@ redirect_from:
       <cite class='work-title' lang='en'>&ldquo;Towards Anytime Retrieval: A Benchmark for Anytime Person Re-Identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <span class='work-meta'>IJCAI 2025 &#128266; Oral</span>
       <span class='paper-tags'><span class='paper-tag'>MoE</span><span class='paper-tag'>Multi-Task Learning</span></span>
-      <span class='paper-actions'><a class='paper-link-button' href='https://arxiv.org/abs/2509.16635' target='_blank' rel='noopener noreferrer'>&#128196; 论文</a> <a class='paper-link-button' href='https://github.com/kw66/AT-ReID' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/AT-ReID' target='_blank' rel='noopener noreferrer'>&#127912; 画图PPT</a></span>
+      <span class='paper-actions'><a class='paper-link-button' href='https://arxiv.org/abs/2509.16635' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg>论文</a> <a class='paper-link-button' href='https://github.com/kw66/AT-ReID' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></svg>项目</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/AT-ReID' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v13H4zM12 17v4M8 21h8M8 12l3-3 3 2 2-3"/></svg>画图PPT</a></span>
     </p>
   </article>
 
@@ -259,7 +259,7 @@ redirect_from:
       <span class='work-authors'>Wajahat Khalid, Bin Liu, <strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Muhammad Ali Qureshi</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;Cloth-Independent Feature Learning from Multi-perspective for Cloth-Changing Person Re-Identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <span class='work-meta'>ICPRAI 2024</span>
-      <span class='paper-actions'><a class='paper-link-button' href='https://dblp.org/rec/conf/icprai/KhalidLLQ24.html' target='_blank' rel='noopener noreferrer'>&#128196; 论文</a></span>
+      <span class='paper-actions'><a class='paper-link-button' href='https://dblp.org/rec/conf/icprai/KhalidLLQ24.html' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg>论文</a></span>
     </p>
   </article>
 
@@ -269,7 +269,7 @@ redirect_from:
       <cite class='work-title' lang='en'>&ldquo;Counterfactual Intervention Feature Transfer for Visible-Infrared Person Re-identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <span class='work-meta'>ECCV 2022</span>
       <span class='paper-tags'><span class='paper-tag'>Causal Inference</span><span class='paper-tag'>Graph</span></span>
-      <span class='paper-actions'><a class='paper-link-button' href='https://arxiv.org/abs/2208.00967' target='_blank' rel='noopener noreferrer'>&#128196; 论文</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/CIFT' target='_blank' rel='noopener noreferrer'>&#127912; 画图PPT</a></span>
+      <span class='paper-actions'><a class='paper-link-button' href='https://arxiv.org/abs/2208.00967' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg>论文</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/CIFT' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v13H4zM12 17v4M8 21h8M8 12l3-3 3 2 2-3"/></svg>画图PPT</a></span>
     </p>
   </article>
 
@@ -279,7 +279,7 @@ redirect_from:
       <cite class='work-title' lang='en'>&ldquo;Cloth-aware Center Cluster Loss for Cloth-Changing Person Re-identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <span class='work-meta'>PRCV 2022</span>
       <span class='paper-tags'><span class='paper-tag'>Metric Learning</span></span>
-      <span class='paper-actions'><a class='paper-link-button' href='https://link.springer.com/chapter/10.1007/978-3-031-18907-4_41' target='_blank' rel='noopener noreferrer'>&#128196; 论文</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/CACC' target='_blank' rel='noopener noreferrer'>&#127912; 画图PPT</a></span>
+      <span class='paper-actions'><a class='paper-link-button' href='https://link.springer.com/chapter/10.1007/978-3-031-18907-4_41' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg>论文</a> <a class='paper-link-button' href='https://github.com/kw66/research-figures/tree/main/CACC' target='_blank' rel='noopener noreferrer'><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v13H4zM12 17v4M8 21h8M8 12l3-3 3 2 2-3"/></svg>画图PPT</a></span>
     </p>
   </article>
 </section>

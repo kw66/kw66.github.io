@@ -57,13 +57,30 @@
       return `${year}-${month}-${day}`;
     }
 
+    let countFrame = 0;
+    let counted = false;
     function renderCounts(uv, pv, dailyUv, dailyPv) {
-      getUvTargets().forEach((el) => {
-        el.textContent = `${uv} (${dailyUv})`;
-      });
-      getPvTargets().forEach((el) => {
-        el.textContent = `${pv} (${dailyPv})`;
-      });
+      const visitors = getUvTargets(), views = getPvTargets();
+      const target = [uv, pv, dailyUv, dailyPv];
+      const animate = !counted && !document.hidden && target.every(Number.isFinite)
+        && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (target.every(Number.isFinite)) counted = true;
+      cancelAnimationFrame(countFrame);
+      const start = performance.now();
+      const paint = now => {
+        const t = animate ? Math.min(1, Math.max(0, (now-start)/480)) : 1;
+        const [u,p,du,dp] = t===1 ? target : target.map(n=>Math.round(n*(1-(1-t)**3)));
+        for (const el of visitors) {
+          el.textContent = u + ' (' + du + ')';
+          el.parentElement.title = '累计访客 ' + uv + '，今日 ' + dailyUv;
+        }
+        for (const el of views) {
+          el.textContent = p + ' (' + dp + ')';
+          el.parentElement.title = '累计浏览 ' + pv + '，今日 ' + dailyPv;
+        }
+        if (t<1) countFrame = requestAnimationFrame(paint);
+      };
+      paint(start);
     }
 
     function renderSnapshotIfAvailable() {

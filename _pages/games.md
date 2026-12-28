@@ -28,7 +28,7 @@ page_class: project-hub-page
       </div>
     </article>
 
-    <article class="catalog-card" data-kind="sim">
+    <article class="catalog-card" data-kind="sim" data-updated="2026-12-28">
       <a class="catalog-cover" href="https://kw66.github.io/PhD_Simulator_V2/" target="_blank" rel="noopener noreferrer" aria-label="游玩研究生模拟器 v2.0"><img src="{{ '/images/works/phd-simulator-v2-cover-card.webp?v=c17c6f59' | relative_url }}" alt="研究生模拟器 V2，六位 Q 版角色的毕业合影" width="1100" height="688" loading="lazy" srcset="/images/thumbs/phd-simulator-v2-cover-320.webp 320w, /images/thumbs/phd-simulator-v2-cover-640.webp 640w, /images/works/phd-simulator-v2-cover-card.webp?v=c17c6f59 1100w" sizes="(max-width: 620px) 94vw, (max-width: 960px) 46vw, 378px" decoding="async"></a>
       <div class="catalog-body">
         <div class="catalog-name"><h2>研究生模拟器 v2.0</h2><span class="catalog-tag">养成模拟</span></div>
@@ -37,7 +37,7 @@ page_class: project-hub-page
       </div>
     </article>
 
-    <article class="catalog-card" data-kind="tactics">
+    <article class="catalog-card" data-kind="tactics" data-updated="2026-12-28">
       <a class="catalog-cover" href="https://kw66.github.io/kw-chess/" target="_blank" rel="noopener noreferrer" aria-label="游玩科王象棋"><img src="{{ '/images/works/kw-chess-cover-card.webp?v=5bc7fe28' | relative_url }}" alt="科王象棋，马魂带领七种棋魂跃出棋盘" width="1100" height="688" loading="lazy" srcset="/images/thumbs/kw-chess-cover-320.webp 320w, /images/thumbs/kw-chess-cover-640.webp 640w, /images/works/kw-chess-cover-card.webp?v=5bc7fe28 1100w" sizes="(max-width: 620px) 94vw, (max-width: 960px) 46vw, 378px" decoding="async"></a>
       <div class="catalog-body">
         <div class="catalog-name"><h2>科王象棋</h2><span class="catalog-tag">策略对战</span></div>

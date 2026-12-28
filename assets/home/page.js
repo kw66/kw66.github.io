@@ -57,6 +57,12 @@ const homeUI = (() => {
       plate.style.width = current.offsetWidth + 'px';
       plate.style.height = current.offsetHeight + 'px';
     }
+    function edges() {
+      const end = container.scrollWidth - container.clientWidth;
+      container.classList.toggle('fade-start', container.scrollLeft > 1);
+      container.classList.toggle('fade-end', container.scrollLeft < end - 1);
+    }
+    container.addEventListener('scroll', edges, { passive: true });
     container.addEventListener('click', (e) => {
       const btn = e.target.closest('button');
       if (!btn) return;
@@ -74,7 +80,10 @@ const homeUI = (() => {
       attributes: true,
       attributeFilter: ['aria-pressed'],
     });
-    const observer = new ResizeObserver(sync);
+    const observer = new ResizeObserver(() => {
+      sync();
+      edges();
+    });
     [container, ...all('button', container)].forEach((el) => observer.observe(el));
     sync();
   }
@@ -103,7 +112,97 @@ const homeUI = (() => {
       notice.textContent = '';
     }, 1800);
   }
-  return { $, all, motion, get, put, watch, button, show, toast, slider };
+  // Warm only the image the visitor has paused over, and honour Data Saver.
+  function warmImage(trigger, url) {
+    if (navigator.connection?.saveData || !matchMedia('(hover:hover)').matches) return;
+    let timer, cached;
+    function start() {
+      clearTimeout(timer);
+      if (cached) return;
+      timer = setTimeout(() => {
+        cached = new Image();
+        cached.fetchPriority = 'low';
+        cached.src = url;
+        cached.onerror = () => {
+          cached = null;
+        };
+      }, 300);
+    }
+    trigger.addEventListener('pointerenter', start);
+    trigger.addEventListener('pointerleave', () => clearTimeout(timer));
+  }
+  function viewer() {
+    const stage = document.createElement('div'),
+      toolbar = document.createElement('div'),
+      pane = document.createElement('div'),
+      picture = new Image();
+    stage.className = 'figure-viewer';
+    toolbar.className = 'figure-tools';
+    pane.className = 'figure-pane';
+    picture.draggable = false;
+    pane.append(picture);
+    stage.append(toolbar, pane);
+    let scale = 1,
+      drag,
+      baseWidth = 0;
+    const less = button('−', '缩小', () => resize(scale / 1.55)),
+      more = button('＋', '放大', () => resize(scale * 1.55)),
+      fit = button('⤢', '还原大小', () => resize(1));
+    toolbar.append(less, more, fit);
+    function resize(next, x, y) {
+      const before = picture.getBoundingClientRect(),
+        r = pane.getBoundingClientRect();
+      if (scale === 1) baseWidth = before.width;
+      scale = baseWidth ? Math.max(1, Math.min(6, next)) : 1;
+      const fx = ((x ?? r.left + r.width / 2) - before.left) / (before.width || 1);
+      const fy = ((y ?? r.top + r.height / 2) - before.top) / (before.height || 1);
+      pane.classList.toggle('magnified', scale > 1);
+      pane.style.setProperty('--zoom-width', baseWidth * scale + 'px');
+      less.disabled = fit.disabled = scale === 1;
+      more.disabled = scale === 6;
+      if (scale === 1) {
+        pane.scrollTo(0, 0);
+        return;
+      }
+      const rect = pane.getBoundingClientRect();
+      pane.scrollLeft = picture.offsetWidth * fx - (x === undefined ? pane.clientWidth / 2 : x - rect.left);
+      pane.scrollTop = picture.offsetHeight * fy - (y === undefined ? pane.clientHeight / 2 : y - rect.top);
+    }
+    resize(1);
+    pane.addEventListener(
+      'wheel',
+      (e) => {
+        if (e.ctrlKey || !e.deltaY) return;
+        e.preventDefault();
+        resize(scale * Math.exp(-Math.sign(e.deltaY) * 0.2), e.clientX, e.clientY);
+      },
+      { passive: false },
+    );
+    picture.onpointerdown = (e) => {
+      if (scale === 1 || e.pointerType === 'touch' || e.button !== 0) return;
+      drag = [e.clientX, e.clientY, pane.scrollLeft, pane.scrollTop];
+      picture.setPointerCapture(e.pointerId);
+      pane.classList.add('dragging');
+    };
+    picture.onpointermove = (e) => {
+      if (!drag) return;
+      pane.scrollTo(drag[2] + drag[0] - e.clientX, drag[3] + drag[1] - e.clientY);
+    };
+    picture.onlostpointercapture = () => {
+      drag = null;
+      pane.classList.remove('dragging');
+    };
+    picture.onclick = (e) => {
+      if (scale === 1 && e.detail < 2) resize(2.3, e.clientX, e.clientY);
+    };
+    picture.ondblclick = () => resize(1);
+    dialog.addEventListener('close', () => resize(1));
+    window.addEventListener('resize', () => {
+      if (dialog.open) resize(1);
+    });
+    return { stage, pane, picture, toolbar, reset: () => resize(1), zoomed: () => scale > 1 };
+  }
+  return { $, all, motion, get, put, watch, button, show, toast, slider, viewer, warmImage };
 })();
 
 (() => {
@@ -119,9 +218,24 @@ const homeUI = (() => {
   const season = Math.floor(((new Date().getMonth() + 10) % 12) / 3);
   root.dataset.season = ['spring', 'summer', 'autumn', 'winter'][season];
   const theme = button('', '切换昼夜', () => {
-    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    put('kw.theme', root.dataset.theme);
-    paint();
+    const flip = () => {
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      put('kw.theme', root.dataset.theme);
+      paint();
+    };
+    if (!document.startViewTransition || motion.matches || root.classList.contains('theme-reveal'))
+      return flip();
+    const rect = theme.getBoundingClientRect(),
+      x = rect.left + rect.width / 2,
+      y = rect.top + rect.height / 2;
+    root.style.setProperty('--cx', x + 'px');
+    root.style.setProperty('--cy', y + 'px');
+    root.style.setProperty(
+      '--reach',
+      Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)) + 'px',
+    );
+    root.classList.add('theme-reveal');
+    document.startViewTransition(flip).finished.finally(() => root.classList.remove('theme-reveal'));
   });
   const paint = () => {
     const dark = root.dataset.theme === 'dark';
@@ -163,16 +277,41 @@ const homeUI = (() => {
     window.scrollTo({ top: 0, behavior: motion.matches ? 'instant' : 'smooth' }),
   );
   top.className = 'home-top';
-  body.append(top);
-  let last = 0;
+  const docked = matchMedia('(max-width:1300px)');
+  function dock() {
+    if (docked.matches) theme.after(top);
+    else body.append(top);
+  }
+  docked.addEventListener('change', dock);
+  dock();
+  document.addEventListener('visibilitychange', () => body.toggleAttribute('data-resting', document.hidden));
+  // Keep only the most recent distinct game launches from this browser.
+  function remember(event) {
+    if (event.defaultPrevented || event.button > 1) return;
+    const a = event.target.closest('.game-room a.catalog-cover,.game-room a.primary,[data-category=games] a');
+    if (!a || a.origin !== location.origin) return;
+    put(
+      'kw.recent',
+      [...new Set([a.pathname, ...get('kw.recent').split('|').filter(Boolean)])].slice(0, 3).join('|'),
+    );
+    window.dispatchEvent(new Event('recentgames'));
+  }
+  document.addEventListener('click', remember);
+  document.addEventListener('auxclick', remember);
   function onScroll() {
     const y = window.scrollY;
     top.hidden = y < 400;
-    if (Math.abs(y - last) < 7 && y > 64) return;
-    mast.classList.toggle('nav-hidden', narrow.matches && y > 100 && y > last);
-    last = y;
+    mast.classList.toggle('has-progress', !top.hidden);
+    top.style.setProperty(
+      '--read',
+      Math.min(
+        100,
+        Math.round((100 * y) / Math.max(1, document.documentElement.scrollHeight - innerHeight)),
+      ) + '%',
+    );
   }
   window.addEventListener('scroll', onScroll, { passive: true });
+  new ResizeObserver(onScroll).observe(body);
   onScroll();
 
   let taps = 0,

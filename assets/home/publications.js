@@ -51,10 +51,28 @@
       '\n}'
     );
   }
-  async function copy(text, label) {
+  const viewer = homeUI.viewer();
+  function openFigure(p) {
+    dismiss();
+    viewer.picture.alt = p.title + ' · 论文配图';
+    viewer.picture.src =
+      '/images/works/research-figures/' + p.figure + (p.figure === 'anfi' ? '-card.png' : '.png');
+    show(viewer.stage);
+  }
+  async function copy(text, label, control) {
     try {
       await navigator.clipboard.writeText(text);
       toast(label + '已复制');
+      if (control) {
+        if (!control.classList.contains('done')) control.dataset.icon = control.innerHTML;
+        control.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>';
+        control.classList.add('done');
+        clearTimeout(control.restore);
+        control.restore = setTimeout(() => {
+          control.innerHTML = control.dataset.icon;
+          control.classList.remove('done');
+        }, 1300);
+      }
     } catch {
       const box = document.createElement('textarea');
       box.readOnly = true;
@@ -69,16 +87,14 @@
     clearTimeout(panelTimer);
     overview.hidden = true;
   }
-  function preview(p, large = false) {
+  function preview(p) {
     const div = document.createElement('div');
     div.className = 'paper-preview';
     if (p.figure) {
       const img = new Image();
       img.alt = p.title + ' · 论文配图';
       img.src =
-        '/images/works/research-figures/' +
-        p.figure +
-        (p.figure === 'anfi' ? '-card.png' : large ? '.png' : '-card.webp');
+        '/images/works/research-figures/' + p.figure + (p.figure === 'anfi' ? '-card.png' : '-card.webp');
       div.append(img);
     }
     return div;
@@ -147,15 +163,16 @@
       mark.textContent = honor.trim();
       meta.append(mark);
     }
-    const tools = [
-      button('复制标题', '复制标题', () => copy(p.title, '标题')),
-      button('BibTeX', '复制 BibTeX', () => copy(bib(p), 'BibTeX')),
-    ];
+    const copyTitle = button('', '复制标题', () => copy(p.title, '标题', copyTitle));
+    copyTitle.innerHTML =
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg>';
+    const tools = [copyTitle, button('BibTeX', '复制 BibTeX', () => copy(bib(p), 'BibTeX'))];
     if (p.figure) {
-      const zoom = button('', '预览论文配图', () => {
-        dismiss();
-        show(preview(p, true));
-      });
+      const zoom = button('', '预览论文配图', () => openFigure(p));
+      homeUI.warmImage(
+        zoom,
+        '/images/works/research-figures/' + p.figure + (p.figure === 'anfi' ? '-card.png' : '.png'),
+      );
       zoom.removeAttribute('title');
       zoom.innerHTML =
         '<svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="M4 18l5-5 3 3 4-5 5 6"/></svg>';
