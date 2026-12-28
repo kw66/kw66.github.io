@@ -2,7 +2,7 @@
 permalink: /games/
 title: "小游戏"
 excerpt: "李旭霖制作的网页小游戏，包括研究生模拟器、科王象棋、研究生塔防、学习成仙、图片勇者和校园回忆录。"
-og_image: "/images/works/phd-simulator-v2-cover-card.webp?v=af27b1fe"
+og_image: "/images/works/phd-simulator-v2-cover-card.webp?v=c17c6f59"
 author_profile: false
 page_class: project-hub-page
 ---
@@ -12,7 +12,7 @@ page_class: project-hub-page
   <div class="project-hub__grid">
     <article class="project-card">
       <a class="project-card__media" href="https://kw66.github.io/PhD_Simulator/" target="_blank" rel="noopener noreferrer" aria-label="打开研究生模拟器v1.0">
-        <img src="{{ '/images/works/phd-simulator-cover-card.webp' | relative_url }}" alt="研究生模拟器v1.0封面" width="1100" height="614" decoding="async" fetchpriority="high">
+        <img src="{{ '/images/works/phd-simulator-cover-card.webp?v=9bbdc796' | relative_url }}" alt="研究生模拟器 V1，同一座校园中正位与逆位角色的昼夜对照" width="1100" height="688" decoding="async" fetchpriority="high">
       </a>
       <div class="project-card__body">
         <div class="project-card__main">
@@ -28,7 +28,7 @@ page_class: project-hub-page
 
     <article class="project-card">
       <a class="project-card__media" href="https://kw66.github.io/PhD_Simulator_V2/" target="_blank" rel="noopener noreferrer" aria-label="打开研究生模拟器v2.0">
-        <img src="{{ '/images/works/phd-simulator-v2-cover-card.webp?v=af27b1fe' | relative_url }}" alt="研究生模拟器v2.0首页，角色图鉴与「大多数」天赋树" width="1035" height="720" loading="lazy" decoding="async">
+        <img src="{{ '/images/works/phd-simulator-v2-cover-card.webp?v=c17c6f59' | relative_url }}" alt="研究生模拟器 V2，六位 Q 版角色的毕业合影" width="1100" height="688" loading="lazy" decoding="async">
       </a>
       <div class="project-card__body">
         <div class="project-card__main">
@@ -44,7 +44,7 @@ page_class: project-hub-page
 
     <article class="project-card">
       <a class="project-card__media" href="https://kw66.github.io/kw-chess/" target="_blank" rel="noopener noreferrer" aria-label="打开科王象棋">
-        <img src="{{ '/images/works/kw-chess-cover-card.webp?v=e85d302f' | relative_url }}" alt="科王象棋首页，马魂与剧情、对弈和比赛入口" width="1440" height="900" loading="lazy" decoding="async">
+        <img src="{{ '/images/works/kw-chess-cover-card.webp?v=5bc7fe28' | relative_url }}" alt="科王象棋，马魂带领七种棋魂跃出棋盘" width="1100" height="688" loading="lazy" decoding="async">
       </a>
       <div class="project-card__body">
         <div class="project-card__main">
@@ -60,7 +60,7 @@ page_class: project-hub-page
 
     <article class="project-card">
       <a class="project-card__media" href="https://kw66.github.io/phd-td/" target="_blank" rel="noopener noreferrer" aria-label="打开研究生塔防">
-        <img src="{{ '/images/works/phd-td-cover-card.webp' | relative_url }}" alt="研究生塔防游戏画面，六种学生在实验室协作处理论文" width="1100" height="725" loading="lazy" decoding="async">
+        <img src="{{ '/images/works/phd-td-cover-card.webp?v=bc975892' | relative_url }}" alt="研究生塔防，六名学生在三排长桌上迎战成群的论文" width="1100" height="688" loading="lazy" decoding="async">
         <span class="project-card__kicker project-card__kicker--status">开发中</span>
       </a>
       <div class="project-card__body">
@@ -77,7 +77,7 @@ page_class: project-hub-page
 
     <article class="project-card">
       <a class="project-card__media" href="https://kw66.github.io/study-ascension/" target="_blank" rel="noopener noreferrer" aria-label="打开学习成仙">
-        <img src="{{ '/images/works/study-ascension-cover-card.png' | relative_url }}" alt="学习成仙水墨游戏界面" width="1440" height="805" loading="lazy" decoding="async">
+        <img src="{{ '/images/works/study-ascension-cover-card.webp?v=62e507d3' | relative_url }}" alt="学习成仙，背书包的学生沿书本铺成的阶梯登上云端仙门" width="1100" height="688" loading="lazy" decoding="async">
         <span class="project-card__kicker project-card__kicker--status">开发中</span>
       </a>
       <div class="project-card__body">
@@ -94,7 +94,7 @@ page_class: project-hub-page
 
     <article class="project-card">
       <a class="project-card__media" href="https://kw66.github.io/photo-hero/" target="_blank" rel="noopener noreferrer" aria-label="打开图片勇者">
-        <img src="{{ '/images/works/photo-hero-cover-card.webp' | relative_url }}" alt="图片勇者封面" width="580" height="368" loading="lazy" decoding="async">
+        <img src="{{ '/images/works/photo-hero-cover-card.webp?v=979f863b' | relative_url }}" alt="图片勇者，手机里的蓝伞变成番茄勇者手中的武器" width="1100" height="688" loading="lazy" decoding="async">
       </a>
       <div class="project-card__body">
         <div class="project-card__main">
@@ -110,7 +110,7 @@ page_class: project-hub-page
 
     <article class="project-card">
       <a class="project-card__media" href="https://kw66.github.io/campus-memoir/" target="_blank" rel="noopener noreferrer" aria-label="打开校园回忆录">
-        <img src="{{ '/images/works/campus-memoir-cover-card.webp' | relative_url }}" alt="校园回忆录封面" width="1100" height="561" loading="lazy" decoding="async">
+        <img src="{{ '/images/works/campus-memoir-cover-card.webp?v=37e381b0' | relative_url }}" alt="校园回忆录，高新校区地图和毕业合照立在翻开的纪念册上" width="1100" height="688" loading="lazy" decoding="async">
       </a>
       <div class="project-card__body">
         <div class="project-card__main">

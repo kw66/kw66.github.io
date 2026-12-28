@@ -34,7 +34,7 @@ redirect_from:
 
       <article class='featured-item' data-featured-item>
         <div class='featured-item-image'>
-          <img src='images/works/phd-simulator-cover-card.webp' alt='研究生模拟器v1.0封面' width='1100' height='614' loading='lazy' decoding='async'>
+          <img src='images/works/phd-simulator-cover-card.webp?v=9bbdc796' alt='研究生模拟器 V1，同一座校园中正位与逆位角色的昼夜对照' width='1100' height='688' loading='lazy' decoding='async'>
         </div>
         <div class='featured-item-body'>
           <h3 class='featured-item-title'>&#127918; &#30740;&#31350;&#29983;&#27169;&#25311;&#22120;v1.0</h3>
@@ -47,7 +47,7 @@ redirect_from:
 
       <article class='featured-item' data-featured-item>
         <div class='featured-item-image'>
-          <img src='images/works/phd-simulator-v2-cover-card.webp?v=af27b1fe' alt='研究生模拟器v2.0首页，角色图鉴与「大多数」天赋树' width='1035' height='720' loading='lazy' decoding='async'>
+          <img src='images/works/phd-simulator-v2-cover-card.webp?v=c17c6f59' alt='研究生模拟器 V2，六位 Q 版角色的毕业合影' width='1100' height='688' loading='lazy' decoding='async'>
         </div>
         <div class='featured-item-body'>
           <h3 class='featured-item-title'>&#127918; &#30740;&#31350;&#29983;&#27169;&#25311;&#22120;v2.0</h3>
@@ -60,7 +60,7 @@ redirect_from:
 
       <article class='featured-item' data-featured-item>
         <div class='featured-item-image'>
-          <img src='images/works/kw-chess-cover-card.webp?v=e85d302f' alt='科王象棋首页，马魂与剧情、对弈和比赛入口' width='1440' height='900' loading='lazy' decoding='async'>
+          <img src='images/works/kw-chess-cover-card.webp?v=5bc7fe28' alt='科王象棋，马魂带领七种棋魂跃出棋盘' width='1100' height='688' loading='lazy' decoding='async'>
         </div>
         <div class='featured-item-body'>
           <h3 class='featured-item-title'>&#128081; &#31185;&#29579;&#35937;&#26827;</h3>
@@ -73,7 +73,7 @@ redirect_from:
 
       <article class='featured-item' data-featured-item>
         <div class='featured-item-image'>
-          <img src='images/works/phd-td-cover-card.webp' alt='研究生塔防游戏画面' width='1100' height='725' loading='lazy' decoding='async'>
+          <img src='images/works/phd-td-cover-card.webp?v=bc975892' alt='研究生塔防，六名学生在三排长桌上迎战成群的论文' width='1100' height='688' loading='lazy' decoding='async'>
         </div>
         <div class='featured-item-body'>
           <h3 class='featured-item-title'>&#127918; 研究生塔防 <span class='featured-status'>开发中</span></h3>
@@ -86,7 +86,7 @@ redirect_from:
 
       <article class='featured-item' data-featured-item>
         <div class='featured-item-image'>
-          <img src='images/works/study-ascension-cover-card.png' alt='学习成仙水墨游戏界面' width='1440' height='805' loading='lazy' decoding='async'>
+          <img src='images/works/study-ascension-cover-card.webp?v=62e507d3' alt='学习成仙，背书包的学生沿书本铺成的阶梯登上云端仙门' width='1100' height='688' loading='lazy' decoding='async'>
         </div>
         <div class='featured-item-body'>
           <h3 class='featured-item-title'>&#128218; 学习成仙 <span class='featured-status'>开发中</span></h3>
@@ -99,7 +99,7 @@ redirect_from:
 
       <article class='featured-item' data-featured-item>
         <div class='featured-item-image'>
-          <img src='images/works/photo-hero-cover-card.webp' alt='图片勇者封面' width='580' height='368' loading='lazy' decoding='async'>
+          <img src='images/works/photo-hero-cover-card.webp?v=979f863b' alt='图片勇者，手机里的蓝伞变成番茄勇者手中的武器' width='1100' height='688' loading='lazy' decoding='async'>
         </div>
         <div class='featured-item-body'>
           <h3 class='featured-item-title'>&#128247; &#22270;&#29255;&#21191;&#32773;</h3>
@@ -112,7 +112,7 @@ redirect_from:
 
       <article class='featured-item' data-featured-item>
         <div class='featured-item-image'>
-          <img src='images/works/campus-memoir-cover-card.webp' alt='校园回忆录封面' width='1100' height='561' loading='lazy' decoding='async'>
+          <img src='images/works/campus-memoir-cover-card.webp?v=37e381b0' alt='校园回忆录，高新校区地图和毕业合照立在翻开的纪念册上' width='1100' height='688' loading='lazy' decoding='async'>
         </div>
         <div class='featured-item-body'>
           <h3 class='featured-item-title'>&#127979; 校园回忆录</h3>
