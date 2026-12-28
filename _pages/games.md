@@ -7,120 +7,78 @@ author_profile: false
 page_class: project-hub-page
 ---
 
-<h1 class="visually-hidden" id="games-heading">小游戏</h1>
-<section class="project-hub project-hub--games" aria-labelledby="games-heading">
-  <div class="project-hub__grid">
-    <article class="project-card">
-      <a class="project-card__media" href="https://kw66.github.io/PhD_Simulator/" target="_blank" rel="noopener noreferrer" aria-label="打开研究生模拟器v1.0">
-        <img src="{{ '/images/works/phd-simulator-cover-card.webp?v=9bbdc796' | relative_url }}" alt="研究生模拟器 V1，同一座校园中正位与逆位角色的昼夜对照" width="1100" height="688" decoding="async" fetchpriority="high">
-      </a>
-      <div class="project-card__body">
-        <div class="project-card__main">
-          <h2>研究生模拟器v1.0</h2>
-          <div class="project-card__actions">
-            <a href="https://kw66.github.io/PhD_Simulator/" target="_blank" rel="noopener noreferrer" aria-label="游玩研究生模拟器v1.0">游玩</a>
-            <a href="https://github.com/kw66/PhD_Simulator" target="_blank" rel="noopener noreferrer" aria-label="查看研究生模拟器v1.0项目">项目</a>
-          </div>
-        </div>
-        <p>研究生日常模拟游戏，要管理科研、生活和导师关系，发表论文并顺利毕业。</p>
+<section class="catalog game-room" aria-labelledby="catalog-title">
+  <div class="catalog-head">
+    <h1 id="catalog-title">小游戏</h1>
+    <div class="catalog-tabs" role="group" aria-label="游戏分类">
+      <button type="button" data-group="all" aria-pressed="true">全部</button>
+      <button type="button" data-group="sim" aria-pressed="false">养成模拟</button>
+      <button type="button" data-group="tactics" aria-pressed="false">策略对战</button>
+      <button type="button" data-group="adventure" aria-pressed="false">探索冒险</button>
+    </div>
+    <div class="catalog-count" aria-live="polite">7 款游戏</div>
+  </div>
+  <div class="catalog-grid">
+    <article class="catalog-card" data-kind="sim">
+      <a class="catalog-cover" href="https://kw66.github.io/PhD_Simulator/" target="_blank" rel="noopener noreferrer" aria-label="游玩研究生模拟器 v1.0"><img src="{{ '/images/works/phd-simulator-cover-card.webp?v=9bbdc796' | relative_url }}" alt="研究生模拟器 V1，同一座校园中正位与逆位角色的昼夜对照" width="1100" height="688" srcset="/images/thumbs/phd-simulator-cover-320.webp 320w, /images/thumbs/phd-simulator-cover-640.webp 640w, /images/works/phd-simulator-cover-card.webp?v=9bbdc796 1100w" sizes="(max-width: 620px) 94vw, (max-width: 960px) 46vw, 378px" decoding="async" fetchpriority="high"></a>
+      <div class="catalog-body">
+        <div class="catalog-name"><h2>研究生模拟器 v1.0</h2><span class="catalog-tag">养成模拟</span></div>
+        <p>选导师、做实验、投论文。三年后，是硕士毕业，还是再读两年冲博士？</p>
+        <div class="catalog-actions"><a class="catalog-action primary" href="https://kw66.github.io/PhD_Simulator/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>游玩</a><a class="catalog-action " href="https://github.com/kw66/PhD_Simulator" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg>项目</a></div>
       </div>
     </article>
 
-    <article class="project-card">
-      <a class="project-card__media" href="https://kw66.github.io/PhD_Simulator_V2/" target="_blank" rel="noopener noreferrer" aria-label="打开研究生模拟器v2.0">
-        <img src="{{ '/images/works/phd-simulator-v2-cover-card.webp?v=c17c6f59' | relative_url }}" alt="研究生模拟器 V2，六位 Q 版角色的毕业合影" width="1100" height="688" loading="lazy" decoding="async">
-      </a>
-      <div class="project-card__body">
-        <div class="project-card__main">
-          <h2>研究生模拟器v2.0</h2>
-          <div class="project-card__actions">
-            <a href="https://kw66.github.io/PhD_Simulator_V2/" target="_blank" rel="noopener noreferrer" aria-label="游玩研究生模拟器v2.0">游玩</a>
-            <a href="https://github.com/kw66/PhD_Simulator_V2" target="_blank" rel="noopener noreferrer" aria-label="查看研究生模拟器v2.0项目">项目</a>
-          </div>
-        </div>
-        <p>研究生日常模拟游戏正式版，18位角色、分支天赋与成就成长，加入毕业盲审、求职和存档回溯。</p>
+    <article class="catalog-card" data-kind="sim">
+      <a class="catalog-cover" href="https://kw66.github.io/PhD_Simulator_V2/" target="_blank" rel="noopener noreferrer" aria-label="游玩研究生模拟器 v2.0"><img src="{{ '/images/works/phd-simulator-v2-cover-card.webp?v=c17c6f59' | relative_url }}" alt="研究生模拟器 V2，六位 Q 版角色的毕业合影" width="1100" height="688" loading="lazy" srcset="/images/thumbs/phd-simulator-v2-cover-320.webp 320w, /images/thumbs/phd-simulator-v2-cover-640.webp 640w, /images/works/phd-simulator-v2-cover-card.webp?v=c17c6f59 1100w" sizes="(max-width: 620px) 94vw, (max-width: 960px) 46vw, 378px" decoding="async"></a>
+      <div class="catalog-body">
+        <div class="catalog-name"><h2>研究生模拟器 v2.0</h2><span class="catalog-tag">养成模拟</span></div>
+        <p>18 位角色与分支天赋。安排每月行动，过毕业盲审，挑选工作。</p>
+        <div class="catalog-actions"><a class="catalog-action primary" href="https://kw66.github.io/PhD_Simulator_V2/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>游玩</a><a class="catalog-action " href="https://github.com/kw66/PhD_Simulator_V2" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg>项目</a></div>
       </div>
     </article>
 
-    <article class="project-card">
-      <a class="project-card__media" href="https://kw66.github.io/kw-chess/" target="_blank" rel="noopener noreferrer" aria-label="打开科王象棋">
-        <img src="{{ '/images/works/kw-chess-cover-card.webp?v=5bc7fe28' | relative_url }}" alt="科王象棋，马魂带领七种棋魂跃出棋盘" width="1100" height="688" loading="lazy" decoding="async">
-      </a>
-      <div class="project-card__body">
-        <div class="project-card__main">
-          <h2>科王象棋</h2>
-          <div class="project-card__actions">
-            <a href="https://kw66.github.io/kw-chess/" target="_blank" rel="noopener noreferrer">游玩</a>
-            <a href="https://github.com/kw66/kw-chess" target="_blank" rel="noopener noreferrer" aria-label="查看科王象棋项目">项目</a>
-          </div>
-        </div>
-        <p>象棋剧情游戏，要在人机大战中下棋、推进剧情，并见证棋魂觉醒。</p>
+    <article class="catalog-card" data-kind="tactics">
+      <a class="catalog-cover" href="https://kw66.github.io/kw-chess/" target="_blank" rel="noopener noreferrer" aria-label="游玩科王象棋"><img src="{{ '/images/works/kw-chess-cover-card.webp?v=5bc7fe28' | relative_url }}" alt="科王象棋，马魂带领七种棋魂跃出棋盘" width="1100" height="688" loading="lazy" srcset="/images/thumbs/kw-chess-cover-320.webp 320w, /images/thumbs/kw-chess-cover-640.webp 640w, /images/works/kw-chess-cover-card.webp?v=5bc7fe28 1100w" sizes="(max-width: 620px) 94vw, (max-width: 960px) 46vw, 378px" decoding="async"></a>
+      <div class="catalog-body">
+        <div class="catalog-name"><h2>科王象棋</h2><span class="catalog-tag">策略对战</span></div>
+        <p>马借友军连跳，车把兵推入敌阵。在十五番棋里逐个唤醒七种棋魂。</p>
+        <div class="catalog-actions"><a class="catalog-action primary" href="https://kw66.github.io/kw-chess/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>游玩</a><a class="catalog-action " href="https://github.com/kw66/kw-chess" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg>项目</a></div>
       </div>
     </article>
 
-    <article class="project-card">
-      <a class="project-card__media" href="https://kw66.github.io/phd-td/" target="_blank" rel="noopener noreferrer" aria-label="打开研究生塔防">
-        <img src="{{ '/images/works/phd-td-cover-card.webp?v=bc975892' | relative_url }}" alt="研究生塔防，六名学生在三排长桌上迎战成群的论文" width="1100" height="688" loading="lazy" decoding="async">
-        <span class="project-card__kicker project-card__kicker--status">开发中</span>
-      </a>
-      <div class="project-card__body">
-        <div class="project-card__main">
-          <h2>研究生塔防</h2>
-          <div class="project-card__actions">
-            <a href="https://kw66.github.io/phd-td/" target="_blank" rel="noopener noreferrer" aria-label="游玩研究生塔防">游玩</a>
-            <a href="https://github.com/kw66/phd-td" target="_blank" rel="noopener noreferrer" aria-label="查看研究生塔防项目">项目</a>
-          </div>
-        </div>
-        <p>科研主题塔防试玩版，安排六种学生入座，在三个月内协作处理论文、触发 SAN 特性并维持实验室经费。</p>
+    <article class="catalog-card" data-kind="tactics">
+      <a class="catalog-cover" href="https://kw66.github.io/phd-td/" target="_blank" rel="noopener noreferrer" aria-label="游玩研究生塔防"><img src="{{ '/images/works/phd-td-cover-card.webp?v=bc975892' | relative_url }}" alt="研究生塔防，六名学生在三排长桌上迎战成群的论文" width="1100" height="688" loading="lazy" srcset="/images/thumbs/phd-td-cover-320.webp 320w, /images/thumbs/phd-td-cover-640.webp 640w, /images/works/phd-td-cover-card.webp?v=bc975892 1100w" sizes="(max-width: 620px) 94vw, (max-width: 960px) 46vw, 378px" decoding="async"></a>
+      <div class="catalog-body">
+        <div class="catalog-name"><h2>研究生塔防</h2><span class="catalog-tag pending">开发中</span></div>
+        <p>六种学生，十二个工位。重排座位，守住三排长桌和实验室经费。</p>
+        <div class="catalog-actions"><a class="catalog-action primary" href="https://kw66.github.io/phd-td/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>游玩</a><a class="catalog-action " href="https://github.com/kw66/phd-td" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg>项目</a></div>
       </div>
     </article>
 
-    <article class="project-card">
-      <a class="project-card__media" href="https://kw66.github.io/study-ascension/" target="_blank" rel="noopener noreferrer" aria-label="打开学习成仙">
-        <img src="{{ '/images/works/study-ascension-cover-card.webp?v=62e507d3' | relative_url }}" alt="学习成仙，背书包的学生沿书本铺成的阶梯登上云端仙门" width="1100" height="688" loading="lazy" decoding="async">
-        <span class="project-card__kicker project-card__kicker--status">开发中</span>
-      </a>
-      <div class="project-card__body">
-        <div class="project-card__main">
-          <h2>学习成仙</h2>
-          <div class="project-card__actions">
-            <a href="https://kw66.github.io/study-ascension/" target="_blank" rel="noopener noreferrer">游玩</a>
-            <a href="https://github.com/kw66/study-ascension" target="_blank" rel="noopener noreferrer" aria-label="查看学习成仙项目">项目</a>
-          </div>
-        </div>
-        <p>水墨风剧情向肉鸽文字游戏，把从幼儿园到博士及更远阶段化为境界、竞争与渡劫。</p>
+    <article class="catalog-card" data-kind="sim">
+      <a class="catalog-cover" href="https://kw66.github.io/study-ascension/" target="_blank" rel="noopener noreferrer" aria-label="游玩学习成仙"><img src="{{ '/images/works/study-ascension-cover-card.webp?v=62e507d3' | relative_url }}" alt="学习成仙，背书包的学生沿书本铺成的阶梯登上云端仙门" width="1100" height="688" loading="lazy" srcset="/images/thumbs/study-ascension-cover-320.webp 320w, /images/thumbs/study-ascension-cover-640.webp 640w, /images/works/study-ascension-cover-card.webp?v=62e507d3 1100w" sizes="(max-width: 620px) 94vw, (max-width: 960px) 46vw, 378px" decoding="async"></a>
+      <div class="catalog-body">
+        <div class="catalog-name"><h2>学习成仙</h2><span class="catalog-tag pending">开发中</span></div>
+        <p>从入园初问境出发，沿水墨时间轴体验求学修仙。当前开放开篇剧情。</p>
+        <div class="catalog-actions"><a class="catalog-action primary" href="https://kw66.github.io/study-ascension/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>游玩</a><a class="catalog-action " href="https://github.com/kw66/study-ascension" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg>项目</a></div>
       </div>
     </article>
 
-    <article class="project-card">
-      <a class="project-card__media" href="https://kw66.github.io/photo-hero/" target="_blank" rel="noopener noreferrer" aria-label="打开图片勇者">
-        <img src="{{ '/images/works/photo-hero-cover-card.webp?v=979f863b' | relative_url }}" alt="图片勇者，手机里的蓝伞变成番茄勇者手中的武器" width="1100" height="688" loading="lazy" decoding="async">
-      </a>
-      <div class="project-card__body">
-        <div class="project-card__main">
-          <h2>图片勇者</h2>
-          <div class="project-card__actions">
-            <a href="https://kw66.github.io/photo-hero/" target="_blank" rel="noopener noreferrer">游玩</a>
-            <a href="https://github.com/kw66/photo-hero" target="_blank" rel="noopener noreferrer" aria-label="查看图片勇者项目">项目</a>
-          </div>
-        </div>
-        <p>照片装备爬塔游戏，要拍照或画出身边小物，把它们鉴定成装备后闯塔。</p>
+    <article class="catalog-card" data-kind="adventure">
+      <a class="catalog-cover" href="https://kw66.github.io/photo-hero/" target="_blank" rel="noopener noreferrer" aria-label="游玩图片勇者"><img src="{{ '/images/works/photo-hero-cover-card.webp?v=979f863b' | relative_url }}" alt="图片勇者，手机里的蓝伞变成番茄勇者手中的武器" width="1100" height="688" loading="lazy" srcset="/images/thumbs/photo-hero-cover-320.webp 320w, /images/thumbs/photo-hero-cover-640.webp 640w, /images/works/photo-hero-cover-card.webp?v=979f863b 1100w" sizes="(max-width: 620px) 94vw, (max-width: 960px) 46vw, 378px" decoding="async"></a>
+      <div class="catalog-body">
+        <div class="catalog-name"><h2>图片勇者</h2><span class="catalog-tag">探索冒险</span></div>
+        <p>拍照、画图，或向星星祈愿。把身边的小物变成装备，挑战 40 层魔塔。</p>
+        <div class="catalog-actions"><a class="catalog-action primary" href="https://kw66.github.io/photo-hero/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>游玩</a><a class="catalog-action " href="https://github.com/kw66/photo-hero" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg>项目</a></div>
       </div>
     </article>
 
-    <article class="project-card">
-      <a class="project-card__media" href="https://kw66.github.io/campus-memoir/" target="_blank" rel="noopener noreferrer" aria-label="打开校园回忆录">
-        <img src="{{ '/images/works/campus-memoir-cover-card.webp?v=37e381b0' | relative_url }}" alt="校园回忆录，高新校区地图和毕业合照立在翻开的纪念册上" width="1100" height="688" loading="lazy" decoding="async">
-      </a>
-      <div class="project-card__body">
-        <div class="project-card__main">
-          <h2>校园回忆录</h2>
-          <div class="project-card__actions">
-            <a href="https://kw66.github.io/campus-memoir/" target="_blank" rel="noopener noreferrer">游玩</a>
-            <a href="https://github.com/kw66/campus-memoir" target="_blank" rel="noopener noreferrer" aria-label="查看校园回忆录项目">项目</a>
-          </div>
-        </div>
-        <p>校园拍照打卡与个人回忆录游戏，可以导入校区地图、点亮拍照点、整理建筑与人物记忆。</p>
+    <article class="catalog-card" data-kind="adventure">
+      <a class="catalog-cover" href="https://kw66.github.io/campus-memoir/" target="_blank" rel="noopener noreferrer" aria-label="游玩校园回忆录"><img src="{{ '/images/works/campus-memoir-cover-card.webp?v=37e381b0' | relative_url }}" alt="校园回忆录，高新校区地图和毕业合照立在翻开的纪念册上" width="1100" height="688" loading="lazy" srcset="/images/thumbs/campus-memoir-cover-320.webp 320w, /images/thumbs/campus-memoir-cover-640.webp 640w, /images/works/campus-memoir-cover-card.webp?v=37e381b0 1100w" sizes="(max-width: 620px) 94vw, (max-width: 960px) 46vw, 378px" decoding="async"></a>
+      <div class="catalog-body">
+        <div class="catalog-name"><h2>校园回忆录</h2><span class="catalog-tag">探索冒险</span></div>
+        <p>导入校园地图，跟着照片重走校园，把宿舍、实验室和同学留在回忆录里。</p>
+        <div class="catalog-actions"><a class="catalog-action primary" href="https://kw66.github.io/campus-memoir/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>游玩</a><a class="catalog-action " href="https://github.com/kw66/campus-memoir" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg>项目</a></div>
       </div>
     </article>
   </div>

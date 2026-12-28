@@ -18,8 +18,7 @@ redirect_from:
     <h2 id="featured-heading">精选作品</h2>
     <div class="categories" role="group" aria-label="作品分类">
       <button data-category-filter="all" aria-pressed="true">全部</button>
-      <button data-category-filter="research">学术研究</button>
-      <button data-category-filter="tools">科研工具</button>
+      <button data-category-filter="research">科研作品</button>
       <button data-category-filter="games">小游戏</button>
     </div>
     <div class="deck-nav">
@@ -37,9 +36,9 @@ redirect_from:
         <div class='featured-item-body'>
           <h3 class='featured-item-title'>&#128339; &#20840;&#26102;&#27573;&#34892;&#20154;&#37325;&#35782;&#21035;</h3>
           <div class='featured-actions'>
-            <a class='featured-button' href='https://arxiv.org/abs/2509.16635' target='_blank' rel='noopener noreferrer'>&#128196; 论文</a>
-            <a class='featured-button' href='https://github.com/kw66/AT-ReID' target='_blank' rel='noopener noreferrer'>&#128451;&#65039; 数据集</a>
-            <a class='featured-button' href='https://github.com/kw66/AT-ReID/tree/main/AT-ReID' target='_blank' rel='noopener noreferrer'>&#128187; 代码</a>
+            <a class='featured-button' href='https://arxiv.org/abs/2509.16635' target='_blank' rel='noopener noreferrer'><span class="action-icon" aria-hidden="true">&#128196;&nbsp;</span>论文</a>
+            <a class='featured-button' href='https://github.com/kw66/AT-ReID' target='_blank' rel='noopener noreferrer'><span class="action-icon" aria-hidden="true">&#128451;&#65039;&nbsp;</span>数据集</a>
+            <a class='featured-button' href='https://github.com/kw66/AT-ReID/tree/main/AT-ReID' target='_blank' rel='noopener noreferrer'><span class="action-icon" aria-hidden="true">&#128187;&nbsp;</span>代码</a>
           </div>
         </div>
       </article>
@@ -135,14 +134,14 @@ redirect_from:
         </div>
       </article>
 
-      <article class='featured-item' data-featured-item data-category='tools'>
+      <article class='featured-item' data-featured-item data-category='research'>
         <a class='featured-item-image' draggable='false' href='/research-figures/' target='_blank' rel='noopener noreferrer'>
           <img src='data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=' data-srcset='images/thumbs/research-figures-cover-320.webp 320w, images/thumbs/research-figures-cover-640.webp 640w, images/works/research-figures-cover-card.webp 1100w' sizes='(max-width: 700px) 196px, 360px' alt='Research figures project cover' width='1100' height='534' decoding='async'>
         </a>
         <div class='featured-item-body'>
-          <h3 class='featured-item-title'>&#128396;&#65039; &#20174;&#33609;&#22270;&#21040;&#25104;&#21697;&#20043;&#31185;&#30740;&#32472;&#22270;</h3>
+          <h3 class='featured-item-title'>&#128396;&#65039; <span class="figure-prefix">从草图到成品之</span>科研绘图</h3>
           <div class='featured-actions'>
-            <a class='featured-button' href='https://github.com/kw66/research-figures' target='_blank' rel='noopener noreferrer'>&#128736;&#65039; 项目</a>
+            <a class='featured-button' href='https://github.com/kw66/research-figures' target='_blank' rel='noopener noreferrer'><span class="action-icon" aria-hidden="true">&#128736;&#65039;&nbsp;</span>项目</a>
           </div>
         </div>
       </article>
@@ -153,7 +152,6 @@ redirect_from:
 <div class="folio-header publications-heading">
   <h2 id="publications-heading">论文 <small id="result-count"></small></h2>
   <select id="paper-year" aria-label="按年份筛选"><option value="">全部年份</option></select>
-  <button id="density" aria-pressed="false">紧凑</button>
 </div>
 <div class='paper-filter-toolbar'>
   <div class='paper-filter-row' id='paper-filter-row' role='group' aria-label='按标签筛选论文'>
@@ -170,8 +168,8 @@ redirect_from:
   <div id='constraints' hidden></div>
 </div>
 
-<section class='paper-list' id='paper-list' aria-labelledby='publications-heading'>
-  <article class='paper-list-item' data-figure='mfen' data-note='通过多频率专家网络研究可见光与红外图像间的行人检索。' data-paper-tags='reid,moe,frequency'>
+<section class='paper-list dense' id='paper-list' aria-labelledby='publications-heading'>
+  <article class='paper-list-item' data-figure='mfen' data-paper-tags='reid,moe,frequency'>
     <p class='paper-entry'>
       <span class='work-authors'><strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Yan Lu, Bin Liu, Qinhong Yang, Qi Chu, Tao Gong, Nenghai Yu</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;MFEN: Multi-Frequency Expert Network for Visible-Infrared Person Re-ID&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
@@ -181,7 +179,7 @@ redirect_from:
     </p>
   </article>
 
-  <article class='paper-list-item' data-figure='ccil' data-note='从因果关系出发，研究换装后仍能识别身份的特征。' data-paper-tags='reid,causal-inference'>
+  <article class='paper-list-item' data-figure='ccil' data-paper-tags='reid,causal-inference'>
     <p class='paper-entry'>
       <span class='work-authors'><strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Yan Lu, Bin Liu, Jiaze Li, Yating Liu, Qi Chu, Mang Ye, Wanli Ouyang, Nenghai Yu</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;Causal Clothes-Invariant Feature Learning for Cloth-Changing Person Re-ID&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
@@ -191,7 +189,7 @@ redirect_from:
     </p>
   </article>
 
-  <article class='paper-list-item' data-figure='anfi' data-note='研究邻居特征之间的交互如何影响行人重识别。' data-paper-tags='reid,graph'>
+  <article class='paper-list-item' data-figure='anfi' data-paper-tags='reid,graph'>
     <p class='paper-entry'>
       <span class='work-authors'><strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Yan Lu, Bin Liu, Jiaze Li, Qinhong Yang, Tao Gong, Qi Chu, Nenghai Yu</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;ANFI: Rethinking Neighbor Feature Interaction in Person Re-ID&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
@@ -201,7 +199,7 @@ redirect_from:
     </p>
   </article>
 
-  <article class='paper-list-item' data-figure='' data-note='跨越航拍和地面摄像机视角，在多个特征空间中学习人物对应关系。' data-paper-tags='reid'>
+  <article class='paper-list-item' data-figure='' data-paper-tags='reid'>
     <p class='paper-entry'>
       <span class='work-authors'>Wajahat Khalid, Bin Liu, <strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Yubo Wang, Muhammad Sher Afgan</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;MCVL: Multi-Space Cross-View Learning for Aerial-Ground Person Re-Identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
@@ -210,7 +208,7 @@ redirect_from:
     </p>
   </article>
 
-  <article class='paper-list-item' data-figure='' data-note='研究基于重建残差的攻击如何影响文本与行人图像之间的检索。' data-paper-tags='reid'>
+  <article class='paper-list-item' data-figure='' data-paper-tags='reid'>
     <p class='paper-entry'>
       <span class='work-authors'>Yubo Wang, Yan Lu, Bin Liu, <strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Jixiang Niu</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;R<sup>2</sup>TUA: Reconstruction-residual Based Targeted and Untargeted Attack Against Text-Image Person Re-Identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
@@ -219,7 +217,7 @@ redirect_from:
     </p>
   </article>
 
-  <article class='paper-list-item' data-figure='magicpaint' data-note='利用扩散模型研究图像修补中的多种编辑操作。' data-paper-tags='inpainting'>
+  <article class='paper-list-item' data-figure='magicpaint' data-paper-tags='inpainting'>
     <p class='paper-entry'>
       <span class='work-authors'>Qinhong Yang, Dongdong Chen, Qi Chu, Tao Gong, Qiankun Liu, Zhentao Tan, <strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Huamin Feng, Nenghai Yu</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;MagicPaint: Operate Anything for Image Inpainting with Diffusion Model&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
@@ -228,7 +226,7 @@ redirect_from:
     </p>
   </article>
 
-  <article class='paper-list-item' data-figure='' data-note='研究无样本回放的终身行人重识别，结合身份级稠密文本和按属性索引的语义原型。' data-paper-tags='reid'>
+  <article class='paper-list-item' data-figure='' data-paper-tags='reid'>
     <p class='paper-entry'>
       <span class='work-authors'>Chenyang Wang, Bin Liu, <strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Nenghai Yu</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;PID-Level Dense Text and Attribute-Indexed Semantic Prototypes for Exemplar-Free Lifelong Person Re-Identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
@@ -237,7 +235,7 @@ redirect_from:
     </p>
   </article>
 
-  <article class='paper-list-item' data-figure='' data-note='研究航拍和地面图像中的视角变化，学习跨视角的行人身份表征。' data-paper-tags='reid'>
+  <article class='paper-list-item' data-figure='' data-paper-tags='reid'>
     <p class='paper-entry'>
       <span class='work-authors'>Wajahat Khalid, Bin Liu, <strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Muhammad Waqas, Muhammad Sher Afgan</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;Bridging the Sky and Ground: Towards View-Invariant Feature Learning for Aerial-Ground Person Re-Identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
@@ -246,7 +244,7 @@ redirect_from:
     </p>
   </article>
 
-  <article class='paper-list-item' data-figure='at-reid' data-note='覆盖昼夜和长短时间跨度的行人检索任务与评测基准。' data-paper-tags='reid,moe,multi-task-learning'>
+  <article class='paper-list-item' data-figure='at-reid' data-paper-tags='reid,moe,multi-task-learning'>
     <p class='paper-entry'>
       <span class='work-authors'><strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Yan Lu, Bin Liu, Jiaze Li, Qinhong Yang, Tao Gong, Qi Chu, Mang Ye, Nenghai Yu</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;Towards Anytime Retrieval: A Benchmark for Anytime Person Re-Identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
@@ -256,7 +254,7 @@ redirect_from:
     </p>
   </article>
 
-  <article class='paper-list-item' data-figure='' data-note='从多种视角学习不依赖服装的特征，用于换装行人重识别。' data-paper-tags='reid'>
+  <article class='paper-list-item' data-figure='' data-paper-tags='reid'>
     <p class='paper-entry'>
       <span class='work-authors'>Wajahat Khalid, Bin Liu, <strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Muhammad Ali Qureshi</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;Cloth-Independent Feature Learning from Multi-perspective for Cloth-Changing Person Re-Identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
@@ -265,7 +263,7 @@ redirect_from:
     </p>
   </article>
 
-  <article class='paper-list-item' data-figure='cift' data-note='用反事实干预研究可见光与红外之间的行人特征迁移。' data-paper-tags='reid,causal-inference,graph'>
+  <article class='paper-list-item' data-figure='cift' data-paper-tags='reid,causal-inference,graph'>
     <p class='paper-entry'>
       <span class='work-authors'><strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Yan Lu, Bin Liu, Yating Liu, Guojun Yin, Qi Chu, Jingyang Huang, Feng Zhu, Rui Zhao, Nenghai Yu</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;Counterfactual Intervention Feature Transfer for Visible-Infrared Person Re-identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>
@@ -275,7 +273,7 @@ redirect_from:
     </p>
   </article>
 
-  <article class='paper-list-item' data-figure='cacc' data-note='利用服装感知的中心聚类损失研究换装行人重识别。' data-paper-tags='reid,metric-learning'>
+  <article class='paper-list-item' data-figure='cacc' data-paper-tags='reid,metric-learning'>
     <p class='paper-entry'>
       <span class='work-authors'><strong class='author-name'><span class='author-name__xu'>Xu</span><span class='author-name__lin'>lin</span> <span class='author-name__li'>Li</span></strong>, Bin Liu, Yan Lu, Qi Chu, Nenghai Yu</span><span class='paper-entry-separator' aria-hidden='true'>,</span>
       <cite class='work-title' lang='en'>&ldquo;Cloth-aware Center Cluster Loss for Cloth-Changing Person Re-identification&rdquo;</cite><span class='paper-entry-separator' aria-hidden='true'>,</span>

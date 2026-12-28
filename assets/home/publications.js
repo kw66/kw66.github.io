@@ -1,10 +1,8 @@
 (() => {
-  const { $, all, motion, button, put, get, toast, show } = homeUI;
+  const { $, all, motion, button, toast, show } = homeUI;
   const entries = all('[data-paper-tags]'),
     chips = all('[data-filter-tag]');
-  const year = $('#paper-year'),
-    density = $('#density'),
-    list = $('#paper-list');
+  const year = $('#paper-year');
   const constraints = $('#constraints');
   const selected = new Set();
   let venue = '',
@@ -83,9 +81,6 @@
         (p.figure === 'anfi' ? '-card.png' : large ? '.png' : '-card.webp');
       div.append(img);
     }
-    const note = document.createElement('p');
-    note.textContent = p.note;
-    div.append(note);
     return div;
   }
   function peek(p, el) {
@@ -126,7 +121,6 @@
       title: title.textContent.trim().replace(/[“”]/g, '').replace('R2TUA', 'R²TUA'),
       url: link?.textContent.includes('论文') ? link.href : null,
       tags: el.dataset.paperTags.split(','),
-      note: el.dataset.note,
       figure: el.dataset.figure,
     };
     const heading = document.createElement('a');
@@ -136,7 +130,7 @@
     heading.innerHTML = title.innerHTML.replace(/[“”]/g, '');
     if (!p.url) heading.title = '查看项目';
     title.replaceChildren(heading);
-    heading.onpointerenter = () => peek(p, heading);
+    if (p.figure) heading.onpointerenter = () => peek(p, heading);
     heading.onpointerleave = dismiss;
     heading.onblur = dismiss;
     heading.onclick = dismiss;
@@ -154,12 +148,21 @@
       meta.append(mark);
     }
     const tools = [
-      button(p.figure ? '看图' : '简介', '预览论文' + (p.figure ? '配图' : '主题'), () =>
-        show(preview(p, true)),
-      ),
       button('复制标题', '复制标题', () => copy(p.title, '标题')),
       button('BibTeX', '复制 BibTeX', () => copy(bib(p), 'BibTeX')),
     ];
+    if (p.figure) {
+      const zoom = button('', '预览论文配图', () => {
+        dismiss();
+        show(preview(p, true));
+      });
+      zoom.removeAttribute('title');
+      zoom.innerHTML =
+        '<svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="M4 18l5-5 3 3 4-5 5 6"/></svg>';
+      zoom.onpointerenter = () => peek(p, zoom);
+      zoom.onpointerleave = dismiss;
+      tools.unshift(zoom);
+    }
     for (const tool of tools) {
       tool.className = 'paper-link-button';
       actions.append(tool);
@@ -191,20 +194,6 @@
       apply(true);
     };
   }
-  function toggleDensity(value) {
-    list.classList.toggle('dense', value);
-    density.setAttribute('aria-pressed', String(value));
-    standard.setAttribute('aria-pressed', String(!value));
-    density.title = '紧凑排版';
-    put('kw.dense', String(value));
-  }
-  const standard = button('标准', '标准排版', () => toggleDensity(false));
-  const modes = document.createElement('div');
-  modes.className = 'modes';
-  density.before(modes);
-  modes.append(standard, density);
-  density.onclick = () => toggleDensity(true);
-  toggleDensity(get('kw.dense') === 'true');
   year.onchange = () => {
     apply(true);
   };
@@ -264,7 +253,6 @@
     saved.tags.forEach((t) => selected.add(t));
   }
   apply();
-  homeUI.slider(modes);
   homeUI.slider($('#paper-filter-row'));
   // Native document scroll restoration retains the reading position on Back.
 })();

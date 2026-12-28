@@ -175,6 +175,51 @@ const homeUI = (() => {
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  let taps = 0,
+    lastTap = 0;
+  // A tiny seasonal surprise, triggered only by deliberate interaction.
+  theme.addEventListener('click', () => {
+    const now = performance.now();
+    taps = now - lastTap < 720 ? taps + 1 : 1;
+    lastTap = now;
+    if (taps === 4) {
+      taps = 0;
+      toast(['🌱 春有新题', '🪷 夏有灵感', '🍂 秋有收获', '❄ 冬有回音'][season]);
+    }
+  });
+  const nav = $('#site-nav');
+  const active = $('a[aria-current]', nav);
+  const indicator = document.createElement('i');
+  indicator.setAttribute('aria-hidden', 'true');
+  nav.prepend(indicator);
+  function moveTo(tab) {
+    if (!tab) return;
+    indicator.style.width = tab.offsetWidth + 'px';
+    indicator.style.transform = 'translateX(' + tab.offsetLeft + 'px)';
+    nav.querySelectorAll('a').forEach((a) => a.classList.toggle('is-lit', a === tab));
+  }
+  moveTo(active);
+  requestAnimationFrame(() => nav.classList.add('ready'));
+  nav.querySelectorAll('a').forEach((a) => {
+    a.addEventListener('pointerenter', (e) => {
+      if (e.pointerType === 'mouse') moveTo(a);
+    });
+    a.addEventListener('focus', () => moveTo(a));
+    a.addEventListener('pointerdown', () => moveTo(a));
+  });
+  nav.addEventListener('pointerleave', () => moveTo(active));
+  nav.addEventListener('focusout', () => moveTo(active));
+  new ResizeObserver(() => moveTo(active)).observe(nav);
+  function restore() {
+    moveTo(active);
+    root.dataset.theme = get('kw.theme') === 'dark' ? 'dark' : 'light';
+    paint();
+  }
+  window.addEventListener('pageshow', restore);
+  window.addEventListener('storage', (event) => {
+    if (event.key === 'kw.theme') restore();
+  });
+  if (!body.classList.contains('is-fixed-scale-home')) return;
   const player = $('#author-avatar-turntable');
   const disc = $('.author__avatar-disc');
   const toggle = $('#author-avatar-slot');
@@ -226,18 +271,6 @@ const homeUI = (() => {
       toast('暂时无法播放，请稍后再试');
     }
   };
-  let taps = 0,
-    lastTap = 0;
-  // A tiny seasonal surprise, triggered only by deliberate interaction.
-  theme.addEventListener('click', () => {
-    const now = performance.now();
-    taps = now - lastTap < 720 ? taps + 1 : 1;
-    lastTap = now;
-    if (taps === 4) {
-      taps = 0;
-      toast(['🌱 春有新题', '🪷 夏有灵感', '🍂 秋有收获', '❄ 冬有回音'][season]);
-    }
-  });
   watch(player, (on) => {
     if (!on && anim) {
       cancelAnimationFrame(anim);

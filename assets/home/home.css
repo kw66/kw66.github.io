@@ -570,7 +570,7 @@ body.is-fixed-scale-home .featured-carousel:after {
 }
 #featured-track .featured-button,
 .is-fixed-scale-home .paper-actions .paper-link-button,
-.is-fixed-scale-home .folio-header :is(select, #density) {
+.is-fixed-scale-home .folio-header select {
   display: inline-flex;
   align-items: center;
   border: 1px solid var(--line);
@@ -587,8 +587,7 @@ body.is-fixed-scale-home .featured-carousel:after {
     background 0.18s;
 }
 #featured-track .featured-button:hover,
-.is-fixed-scale-home .paper-actions .paper-link-button:hover,
-.is-fixed-scale-home .folio-header #density:hover {
+.is-fixed-scale-home .paper-actions .paper-link-button:hover {
   color: var(--accent);
   background: var(--wash);
 }
@@ -611,9 +610,6 @@ body.is-fixed-scale-home .publications-heading {
   margin-left: auto;
   width: auto;
   font-size: 13px;
-  min-height: 32px;
-}
-.is-fixed-scale-home .folio-header #density {
   min-height: 32px;
 }
 body.is-fixed-scale-home .paper-filter-toolbar {
@@ -835,9 +831,6 @@ body.is-fixed-scale-home .paper-filter-chip:is(.is-active, :hover) {
   right: 5px;
   top: 4px;
 }
-.paper-preview p {
-  margin: 10px 0;
-}
 .paper-preview img {
   display: block;
   max-width: 100%;
@@ -858,7 +851,7 @@ body.is-fixed-scale-home .paper-filter-chip:is(.is-active, :hover) {
 .paper-hover {
   position: fixed;
   width: 380px;
-  padding: 10px 13px 1px;
+  padding: 11px;
   z-index: 50;
   pointer-events: none;
 }
@@ -991,7 +984,6 @@ body.is-fixed-scale-home .paper-filter-chip:is(.is-active, :hover) {
   body.is-fixed-scale-home .folio-header button,
   body.is-fixed-scale-home .paper-filter-chip,
   body.is-fixed-scale-home .folio-header #paper-year,
-  body.is-fixed-scale-home .folio-header #density,
   #featured-track .featured-button,
   #paper-list .paper-actions .paper-link-button,
   #paper-list.dense .paper-link-button,
@@ -1068,7 +1060,7 @@ body.is-fixed-scale-home .paper-filter-chip:is(.is-active, :hover) {
   }
 }
 @media (max-width: 365px) {
-  body.is-fixed-scale-home .folio-header :is(button, #density, #paper-year) {
+  body.is-fixed-scale-home .folio-header :is(button, #paper-year) {
     padding-inline: 5px;
     font-size: 11px;
   }
@@ -1319,8 +1311,7 @@ body.is-fixed-scale-home .sliding-tabs {
     height 0.28s,
     opacity 0.15s;
 }
-#main .sliding-tabs button,
-#main .sliding-tabs #density {
+#main .sliding-tabs button {
   position: relative;
   display: flex;
   align-items: center;
@@ -1349,8 +1340,7 @@ body.is-fixed-scale-home .sliding-tabs {
   background: var(--rim);
   opacity: 0.55;
 }
-#main .sliding-tabs button[aria-pressed='true'],
-#main .sliding-tabs #density[aria-pressed='true'] {
+#main .sliding-tabs button[aria-pressed='true'] {
   color: var(--plate-text);
 }
 #main .sliding-tabs button:is(:hover, :focus-visible) {
@@ -1623,7 +1613,6 @@ body.is-fixed-scale-home #sidebar-home-tools .slot-machine-reel:before {
     width: 8px;
   }
   #main .sliding-tabs button,
-  #main .sliding-tabs #density,
   #main #paper-filter-row button {
     min-height: 36px;
     padding: 5px 8px;
@@ -1653,8 +1642,7 @@ body.is-fixed-scale-home #sidebar-home-tools .slot-machine-reel:before {
   }
 }
 @media (max-width: 370px) {
-  #main .sliding-tabs button,
-  #main .sliding-tabs #density {
+  #main .sliding-tabs button {
     padding-inline: 6px;
   }
   #sidebar-home-tools {

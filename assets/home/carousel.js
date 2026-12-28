@@ -78,7 +78,9 @@
       widths.set(card, width + gap);
     });
     total = items.reduce((sum, c) => sum + widths.get(c), 0);
-    loop = total - gap > view.clientWidth;
+    // A pair cannot loop without exposing the end of the track during a drag.
+    track.classList.toggle('is-pair', items.length === 2);
+    loop = items.length > 2 && total - gap > view.clientWidth;
     nav.hidden = !loop;
     progress.parentElement.hidden = !loop;
     progress.style.width = 100 / items.length + '%';

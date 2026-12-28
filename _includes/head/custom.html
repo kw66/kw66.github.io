@@ -9,14 +9,19 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="{{ '/assets/css/academicons.css' | relative_url }}"/>
 
-{% if page.url == "/" %}
+{% if page.url == "/" or page.page_class == "project-hub-page" %}
 <script>
   try {
     document.documentElement.dataset.theme = localStorage.getItem('kw.theme') === 'dark' ? 'dark' : 'light';
   } catch {}
 </script>
 <link rel="stylesheet" href="/assets/home/home.css?v={{ site.time | date: '%s' }}">
-{% assign features = "page,carousel,publications,play" | split: "," %}
+<link rel="stylesheet" href="/assets/home/site.css?v={{ site.time | date: '%s' }}">
+{% if page.url == "/" %}
+  {% assign features = "page,carousel,publications,play" | split: "," %}
+{% else %}
+  {% assign features = "page,catalog" | split: "," %}
+{% endif %}
 {% for feature in features %}
 <script defer src="/assets/home/{{ feature }}.js?v={{ site.time | date: '%s' }}"></script>
 {% endfor %}

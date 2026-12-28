@@ -1,4 +1,4 @@
-{% unless page.permalink == "/" or page.url == "/" %}
+{% unless page.permalink == "/" or page.url == "/" or page.page_class == "project-hub-page" %}
 <script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
 {% endunless %}
 

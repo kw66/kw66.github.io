@@ -9,7 +9,7 @@
     score = $('#linkup-fortune');
   const mascotSources = Array.from(
     { length: 91 },
-    (_, i) => '/images/mascots-webp/mascot-' + (i + 1) + '.webp',
+    (_, i) => '/images/mascots-webp/mascot-' + String(i + 1).padStart(2, '0') + '.webp',
   ).filter((s) => !s.endsWith('-43.webp'));
   const authorAvatarReelId = 'author-avatar-reel';
   const avatarState = {};
@@ -125,10 +125,18 @@
     const item = document.createElement('div');
     item.className = 'slot-machine-item';
     const img = document.createElement('img');
-    img.alt = '';
+    img.alt = '✦';
     img.decoding = 'async';
     img.loading = 'eager';
     img.src = src;
+    // Keep an identifiable result if a request fails, without redrawing the prize.
+    img.addEventListener(
+      'error',
+      () => {
+        item.textContent = '🎲 ' + (getMascotIndex(src) + 1);
+      },
+      { once: true },
+    );
     item.appendChild(img);
     return item;
   }
@@ -334,7 +342,18 @@
           { duration: prefersReducedMotion ? 1 : 960 + 410 * i, easing: 'cubic-bezier(.12,.72,.15,1)' },
         );
         await anim.finished.catch(() => {});
-        render(i);
+        // Keep the loaded winning tile and its immediate neighbours in place.
+        const winner = track.children[pool.length - 2];
+        const tiles = [
+          winner.previousElementSibling.previousElementSibling,
+          winner.previousElementSibling,
+          winner,
+          winner.nextElementSibling,
+        ];
+        while (tiles.length < 6) tiles.push(createSlotItem(randomFrom(mascotSources)));
+        track.replaceChildren(...tiles);
+        positions[i] = 0;
+        track.style.transform = 'translateX(' + getSlotTranslate(m, center) + 'px)';
       }),
     );
     spinning = false;
