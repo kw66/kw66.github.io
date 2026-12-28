@@ -730,6 +730,103 @@ body[data-home-view] .site-bar .daylight:hover,
   font: 650 12px var(--kw-font-ui);
   box-shadow: 0 2px 10px #2224;
 }
+/* Keep the full game artwork visible as the number of columns changes. */
+.game-room {
+  padding-block: 18px 34px;
+  --game-cols: 4;
+  --game-gap: 16px;
+}
+.game-room .catalog-head {
+  margin-bottom: 16px;
+}
+.game-room .catalog-grid {
+  gap: var(--game-gap);
+}
+.game-room .catalog-card {
+  flex-basis: calc((100% + var(--game-gap)) / var(--game-cols) - var(--game-gap));
+  border-radius: 12px;
+}
+.game-room .catalog-cover {
+  border-radius: 12px 12px 0 0;
+}
+.game-room .catalog-body {
+  padding: 11px 13px 13px;
+  gap: 7px;
+}
+.game-room .catalog-name {
+  gap: 5px;
+}
+.game-room .catalog-name h2 {
+  font-size: 16px;
+  letter-spacing: 0;
+}
+.game-room .catalog-tag,
+.game-room .catalog-card .update-mark {
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+.game-room .catalog-card .update-mark {
+  top: 8px;
+  right: 8px;
+}
+.game-room .catalog-body p {
+  font-size: 13px;
+  line-height: 1.55;
+  text-wrap: balance;
+}
+.game-room .catalog-actions {
+  padding-top: 1px;
+  gap: 5px;
+}
+.game-room .catalog-actions .catalog-action {
+  min-height: 32px;
+  padding: 5px 11px;
+}
+.game-room .catalog-actions .primary {
+  padding-inline: 15px;
+}
+@media (max-width: 1023px) {
+  .game-room {
+    --game-cols: 3;
+    --game-gap: 14px;
+  }
+}
+@media (max-width: 767px) {
+  .game-room {
+    --game-cols: 2;
+    --game-gap: 12px;
+  }
+  .game-room .catalog-actions .catalog-action {
+    min-height: 36px;
+  }
+}
+@media (max-width: 519px) {
+  .game-room {
+    --game-gap: 10px;
+    padding-top: 14px;
+  }
+  .game-room .catalog-body {
+    padding: 9px;
+    gap: 6px;
+  }
+  .game-room .catalog-name h2 {
+    font-size: clamp(14px, 3.8vw, 16px);
+  }
+  .game-room .catalog-tag:not(.pending) {
+    display: none;
+  }
+  .game-room .catalog-body p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .game-room .catalog-actions .catalog-action {
+    flex: 1;
+    gap: 3px;
+    font-size: 12px;
+    padding-inline: 3px;
+  }
+}
 .catalog-actions .catalog-action.primary:hover {
   color: var(--plate-text);
   box-shadow: 0 4px 10px #99682927;
