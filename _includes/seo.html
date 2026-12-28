@@ -7,7 +7,7 @@
 {% assign canonical_url = page.url | replace: "index.html", "" | prepend: seo_url %}
 {% assign seo_title = page.title | default: site.title %}
 {% if page.url == "/" %}
-  {% assign seo_title = site.title | append: "（李旭霖）" %}
+  {% assign seo_title = site.title %}
   {% assign browser_title = site.title | append: " | 个人主页" %}
 {% else %}
   {% assign browser_title = seo_title | append: " | " | append: site.title %}
@@ -79,7 +79,6 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Xulin Li",
-  "alternateName": "李旭霖",
   "url": "{{ seo_url }}",
   "image": "{{ '/images/avatar-xulin.jpg' | prepend: seo_url }}",
   "hasCredential": {

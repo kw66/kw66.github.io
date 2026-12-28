@@ -1,7 +1,7 @@
 ---
 permalink: /games/
 title: "小游戏"
-excerpt: "李旭霖制作的网页小游戏，包括研究生模拟器、科王象棋、研究生塔防、学习成仙、图片勇者和校园回忆录。"
+excerpt: "网页小游戏，包括研究生模拟器、科王象棋、研究生塔防、学习成仙、图片勇者和校园回忆录。"
 og_image: "/images/works/phd-simulator-v2-cover-card.webp?v=c17c6f59"
 author_profile: false
 page_class: project-hub-page

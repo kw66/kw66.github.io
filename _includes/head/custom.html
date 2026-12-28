@@ -9,6 +9,18 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="{{ '/assets/css/academicons.css' | relative_url }}"/>
 
+{% if page.url == "/" %}
+<script>
+  try {
+    document.documentElement.dataset.theme = localStorage.getItem('kw.theme') === 'dark' ? 'dark' : 'light';
+  } catch {}
+</script>
+<link rel="stylesheet" href="/assets/home/home.css?v={{ site.time | date: '%s' }}">
+{% assign features = "page,carousel,publications,play" | split: "," %}
+{% for feature in features %}
+<script defer src="/assets/home/{{ feature }}.js?v={{ site.time | date: '%s' }}"></script>
+{% endfor %}
+{% else %}
 <script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({
@@ -20,4 +32,5 @@
 </script>
 <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
 
+{% endif %}
 <!-- end custom head snippets -->

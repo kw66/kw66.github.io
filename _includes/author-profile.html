@@ -26,7 +26,7 @@
           </span>
         </button>
         <span class="author__avatar-tonearm" aria-hidden="true"></span>
-        <audio id="author-avatar-audio" preload="metadata" loop hidden>
+        <audio id="author-avatar-audio" preload="none" loop hidden>
           <source src="{{ '/assets/audio/music-overworld-day.mp3' | relative_url }}" type="audio/mpeg">
         </audio>
       </div>
@@ -38,7 +38,7 @@
   <div class="author__content">
     <h3 class="author__name">{{ display_name }}</h3>
     {% if page.permalink == "/" or page.url == "/" %}
-      {% if author.bio %}<p class="author__bio author__bio--homepage">{{ author.bio | replace_first: ', ', '<br>' }}</p>{% endif %}
+      {% if author.bio %}<p class="author__bio author__bio--homepage">Ph.D. · USTC<br><span>Computer Vision · Re-ID</span></p>{% endif %}
     {% else %}
       {% if author.bio %}<p class="author__bio">{{ author.bio | replace_first: ', ', '<br>' }}</p>{% endif %}
     {% endif %}
@@ -50,7 +50,7 @@
         {% if author.github or author.xiaohongshu %}
           <div class="author__profile-linkrow">
             {% if author.github %}
-              <a class="author__profile-link" href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> Github</a>
+              <a class="author__profile-link" href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a>
             {% endif %}
             {% if author.xiaohongshu %}
               <a class="author__profile-link" href="{{ author.xiaohongshu }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-book-open" aria-hidden="true"></i> 小红书</a>
@@ -62,7 +62,7 @@
     <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
     <ul class="author__urls social-icons">
       {% if author.github %}
-        <li><a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> Github</a></li>
+        <li><a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
       {% endif %}
       {% if author.xiaohongshu %}
         <li><a href="{{ author.xiaohongshu }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-book-open" aria-hidden="true"></i> 小红书</a></li>
