@@ -136,7 +136,7 @@ redirect_from:
 
       <article class='featured-item' data-featured-item data-category='research'>
         <a class='featured-item-image' draggable='false' href='/research-figures/' target='_blank' rel='noopener noreferrer'>
-          <img src='/images/works/figure-studio.svg' alt='科研绘图，从草图到成品' width='1120' height='600' decoding='async'>
+          <img src='data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=' data-srcset='images/thumbs/research-figures-cover-320.webp 320w, images/thumbs/research-figures-cover-640.webp 640w, images/works/research-figures-cover-card.webp 1100w' sizes='(max-width: 700px) 196px, 360px' alt='Research figures project cover' width='1100' height='534' decoding='async'>
         </a>
         <div class='featured-item-body'>
           <h3 class='featured-item-title'>&#128396;&#65039; <span class="figure-prefix">从草图到成品之</span>科研绘图</h3>

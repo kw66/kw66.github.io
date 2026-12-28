@@ -123,7 +123,9 @@
     modal.setAttribute('aria-label', picture.alt);
   }
   function fullImage(thumbnail) {
-    return thumbnail.src.replace('-card.webp', '.png');
+    return thumbnail.src
+      .replace('/research-figures-cover-card.webp', '/research-figures-cover.jpg')
+      .replace('-card.webp', '.png');
   }
   for (const card of cards) {
     const trigger = $('[data-zoom]', card);

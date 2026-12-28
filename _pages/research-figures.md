@@ -20,10 +20,10 @@ page_class: project-hub-page
   </div>
   <div class="catalog-grid">
     <article class="catalog-card" data-kind="collection">
-      <button type="button" class="catalog-cover" aria-label="放大画图合集" data-zoom><img src="{{ '/images/works/figure-studio.svg' | relative_url }}" alt="画图合集封面" width="1120" height="600" decoding="async" fetchpriority="high"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg></span></button>
+      <button type="button" class="catalog-cover" aria-label="放大画图合集" data-zoom><img src="{{ '/images/works/research-figures-cover-card.webp' | relative_url }}" alt="画图合集封面" width="1100" height="534" decoding="async" fetchpriority="high"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg></span></button>
       <div class="catalog-body">
         <div class="catalog-name"><h2>画图合集</h2><span class="catalog-tag">可编辑 PPT</span></div>
-        <div class="catalog-actions"><a class="catalog-action primary" href="https://raw.githubusercontent.com/kw66/research-figures/main/FigureCollection/%E7%94%BB%E5%9B%BE%E5%90%88%E9%9B%86.pptx" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载 PPT</a><a class="catalog-action" href="/images/works/research-figures-cover.jpg" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12 4 4L8 20H4zM14 6l4 4M12 20h9"/></svg>草图</a><a class="catalog-action " href="https://github.com/kw66/research-figures/tree/main/FigureCollection" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h8l2 2h10v12H2Z"/></svg>源文件</a></div>
+        <div class="catalog-actions"><a class="catalog-action primary" href="https://raw.githubusercontent.com/kw66/research-figures/main/FigureCollection/%E7%94%BB%E5%9B%BE%E5%90%88%E9%9B%86.pptx" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载 PPT</a><a class="catalog-action " href="https://github.com/kw66/research-figures/tree/main/FigureCollection" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h8l2 2h10v12H2Z"/></svg>源文件</a></div>
       </div>
     </article>
 
